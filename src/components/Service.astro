@@ -6,8 +6,8 @@ import Base from '../layouts/Base.astro';
 import Logo from './Logo.astro';
 import LangSwitch from './LangSwitch.astro';
 import { I18N, kernHtml, langPath } from '../i18n/index.js';
-import { UI, HUB, svcPath, findSvc, svcAlternates, switchHrefs } from '../data/services.js';
-import { SITE, LIVE, waLink } from '../lib/site.js';
+import { UI, HUB, svcPath, findSvc, svcAlternates, switchHrefs, priceFrom, UPDATED, dateLabel } from '../data/services.js';
+import { SITE, LIVE, waLink, SAME_AS } from '../lib/site.js';
 interface Props { s: any; lang: string }
 const { s, lang } = Astro.props;
 const T = I18N[lang];
@@ -20,7 +20,11 @@ const [pMin, pMax] = s.price.range;
 const steps = s.steps || U.steps;
 const related = (s.related || []).map((id) => findSvc(lang, id)).filter(Boolean);
 const alts = svcAlternates(s.id);
-const org = { '@type': 'Organization', '@id': SITE + '/#org', name: 'Arel Group', url: SITE + '/' };
+const org = { '@type': 'Organization', '@id': SITE + '/#org', name: 'Arel Group', url: SITE + '/', ...(SAME_AS.length ? { sameAs: SAME_AS } : {}) };
+// "In breve": risposta diretta in cima alla pagina (la parte che motori e AI citano più volentieri)
+const updated = UPDATED[s.id];
+const unit = s.perMonth ? ' ' + U.month : s.perPerson ? ' ' + U.person : '';
+const priceText = U.from.charAt(0).toUpperCase() + U.from.slice(1) + ' ' + priceFrom(lang, pMin).replace(/ €/g, '\u00a0€') + unit + (lang === 'fr' ? ' ' : ', ') + U.vatEx;
 // Corsi (es. formazione AI Act): nodo Course con edizioni online/in presenza per i risultati "corsi" di Google
 const course = s.course && {
   '@type': 'Course',
@@ -40,6 +44,17 @@ const jsonld = {
   '@context': 'https://schema.org',
   '@graph': [
     {
+      '@type': 'WebPage',
+      '@id': url,
+      url,
+      name: s.title,
+      description: s.description,
+      inLanguage: lang,
+      ...(updated ? { dateModified: updated } : {}),
+      about: { '@id': url + '#service' },
+      breadcrumb: { '@id': url + '#breadcrumb' },
+    },
+    {
       '@type': 'Service',
       '@id': url + '#service',
       name: s.name,
@@ -57,6 +72,7 @@ const jsonld = {
     },
     {
       '@type': 'BreadcrumbList',
+      '@id': url + '#breadcrumb',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: U.home, item: new URL(home, SITE).href },
         { '@type': 'ListItem', position: 2, name: U.services, item: new URL(HUB[lang], SITE).href },
@@ -88,6 +104,12 @@ const jsonld = {
         <a class="btn btn-primary" href={home + '#contatti'}><span>{s.ctaLabel || U.cta}</span><span class="arr">→</span></a>
         <a class="btn btn-ghost" href="#prezzi">{U.priceLink}</a>
       </div>
+      <dl class="svc-brief" aria-label={U.brief}>
+        <div><dt>{U.bWhat}</dt><dd>{s.summary}</dd></div>
+        <div><dt>{U.bPrice}</dt><dd>{priceText}</dd></div>
+        <div><dt>{U.bWhere}</dt><dd>{U.bWhereText}</dd></div>
+      </dl>
+      {updated && <p class="svc-updated">{U.updated} <time datetime={updated}>{dateLabel(lang, updated)}</time></p>}
     </div>
   </div>
 
