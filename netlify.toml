@@ -5,6 +5,10 @@
   command = "npm run build"
   publish = "dist"
 
+# IndexNow: avvisa Bing delle pagine nuove o cambiate dopo ogni deploy di produzione
+[[plugins]]
+  package = "/netlify/plugins/indexnow"
+
 [functions]
   directory = "netlify/functions"
   node_bundler = "esbuild"
@@ -65,3 +69,9 @@
   for = "/llms.txt"
   [headers.values]
     Content-Type = "text/plain; charset=utf-8"
+
+# impronte delle pagine usate dal plugin IndexNow: non vanno nei risultati di ricerca
+[[headers]]
+  for = "/indexnow.json"
+  [headers.values]
+    X-Robots-Tag = "noindex"
