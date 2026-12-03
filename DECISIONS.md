@@ -1,5 +1,10 @@
 # DECISIONS
 
+## 2026-12-03 · "In breve" e data di aggiornamento nelle pagine servizio
+- Sotto i bottoni dell'hero: riquadro "In breve" (Cosa / Prezzo / Dove) in tutte le lingue. È la risposta diretta che Bing, Copilot e Google citano più volentieri.
+- "Aggiornato il …" visibile + nodo WebPage con `dateModified` nel JSON-LD. Le date stanno in `UPDATED` di `src/data/services.js`: aggiornarle quando si cambia il testo di una pagina (non a ogni build, altrimenti la data perde valore).
+- `SAME_AS` in `src/lib/site.js`: profili ufficiali esterni (LinkedIn, Google Business...) messi nei dati strutturati dell'azienda. Solo profili reali.
+
 ## 2026-12-03 · IndexNow per Bing
 - Plugin locale `netlify/plugins/indexnow`: dopo ogni deploy di produzione su arelgroup.it invia a IndexNow solo le pagine nuove o cambiate (confronta le impronte con `/indexnow.json` del deploy precedente). Anteprime e branch non inviano nulla.
 - Chiave pubblica in `public/<chiave>.txt` (non è un segreto). Se si cambia la chiave, cambiarla anche nel plugin.

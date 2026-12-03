@@ -487,3 +487,12 @@ footer{border-top:1px solid var(--line);padding-block:56px calc(40px + env(safe-
 /* pagine servizio (senza menu a tendina): su tablet e telefono resta visibile solo la prima voce (Servizi) */
 @media (max-width:980px){.nav-keep1{display:flex}.nav-keep1 a:not(:first-child){display:none}.nav-keep1 + .nav-right{margin-left:0}}
 .menusw nav a.nav-new{color:var(--accent2)}
+
+/* "In breve" in cima alle pagine servizio + data di aggiornamento */
+.svc-brief{display:grid;gap:0;margin:36px 0 0;max-width:44em;border:1px solid var(--line2);border-radius:16px;background:rgba(15,26,51,.6)}
+.svc-brief div{display:grid;grid-template-columns:6.5em 1fr;gap:12px;padding:14px 18px}
+.svc-brief div + div{border-top:1px solid var(--line)}
+.svc-brief dt{font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent2);padding-top:2px}
+.svc-brief dd{margin:0;color:var(--text);font-size:15.5px;line-height:1.5}
+.svc-updated{margin-top:14px;font-size:13.5px;color:var(--muted)}
+@media (max-width:520px){.svc-brief div{grid-template-columns:1fr;gap:4px}}

@@ -1,7 +1,7 @@
 // Helper per le lingue: URL, correzione rt/ft nei titoli, stringhe per lo script client, JSON-LD.
 import { I18N, DEMO, LANGS, DEFAULT_LANG } from './strings.js';
 import baseLd from '../data/home-ld.json';
-import { SITE } from '../lib/site.js';
+import { SITE, SAME_AS } from '../lib/site.js';
 
 export { I18N, DEMO, LANGS, DEFAULT_LANG };
 export { LANG_NAMES, OG_LOCALE } from './strings.js';
@@ -32,6 +32,7 @@ export function homeLd(lang) {
   const org = ld['@graph'][0];
   org['@id'] = SITE + '/#org';
   org.description = T.ld_desc;
+  if (SAME_AS.length) org.sameAs = SAME_AS;
   org.hasOfferCatalog.name = T.nav_sol;
   org.hasOfferCatalog.itemListElement.forEach((it, i) => { it.itemOffered.name = T[`ld_s${i + 1}`] || it.itemOffered.name; });
   ld['@graph'][1] = {
