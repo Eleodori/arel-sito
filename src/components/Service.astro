@@ -75,7 +75,7 @@ const jsonld = {
 ---
 <Base lang={lang} path={path} alt={alts} title={s.title} description={s.description} jsonld={jsonld}>
 <div class="glow" aria-hidden="true"></div>
-<header class="nav"><div class="wrap nav-in"><a class="logo" href={home} aria-label="Arel Group, home"><Logo /></a><nav class="nav-links" aria-label={T.nav_aria}><a href={HUB[lang]}>{U.services}</a><a href={home + '#lab'}>{T.nav_lab}</a><a href={home + '#faq'}>{T.nav_faq}</a>{lang === 'it' && !(s.id === 'formazione-ai-act') && <a class="nav-new" href="/servizi/formazione-ai-act/">Formazione AI Act</a>}</nav><div class="nav-right"><LangSwitch lang={lang} hrefs={switchHrefs(alts)} /><a class="btn btn-primary btn-sm" href={home + '#contatti'}>{T.nav_cta}</a></div></div></header>
+<header class="nav"><div class="wrap nav-in"><a class="logo" href={home} aria-label="Arel Group, home"><Logo /></a><nav class="nav-links nav-keep1" aria-label={T.nav_aria}><a href={HUB[lang]}>{U.services}</a><a href={home + '#lab'}>{T.nav_lab}</a><a href={home + '#faq'}>{T.nav_faq}</a>{lang === 'it' && !(s.id === 'formazione-ai-act') && <a class="nav-new" href="/servizi/formazione-ai-act/">Formazione AI Act</a>}</nav><div class="nav-right"><LangSwitch lang={lang} hrefs={switchHrefs(alts)} /><a class="btn btn-primary btn-sm" href={home + '#contatti'}>{T.nav_cta}</a></div></div></header>
 <main class="svc">
   <div class="wrap">
     <nav class="crumbs" aria-label={U.crumbs}><a href={home}>{U.home}</a> <span aria-hidden="true">›</span> <a href={HUB[lang]}>{U.services}</a> <span aria-hidden="true">›</span> <span aria-current="page">{s.name}</span></nav>

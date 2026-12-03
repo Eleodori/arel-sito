@@ -484,5 +484,6 @@ footer{border-top:1px solid var(--line);padding-block:56px calc(40px + env(safe-
 .hero-news b{flex:none;padding:3px 10px;border-radius:999px;background:var(--accent);color:var(--ink);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
 @media (min-width:981px) and (max-width:1120px){.nav-links{gap:20px}}
 
-/* su tablet e telefono resta visibile solo la prima voce del menu (Servizi) */
-@media (max-width:980px){.nav-links{display:flex}.nav-links a:not(:first-child){display:none}.nav-links + .nav-right{margin-left:0}}
+/* pagine servizio (senza menu a tendina): su tablet e telefono resta visibile solo la prima voce (Servizi) */
+@media (max-width:980px){.nav-keep1{display:flex}.nav-keep1 a:not(:first-child){display:none}.nav-keep1 + .nav-right{margin-left:0}}
+.menusw nav a.nav-new{color:var(--accent2)}

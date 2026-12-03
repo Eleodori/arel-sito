@@ -1,5 +1,10 @@
 # DECISIONS
 
+## 2026-12-03 · IndexNow per Bing
+- Plugin locale `netlify/plugins/indexnow`: dopo ogni deploy di produzione su arelgroup.it invia a IndexNow solo le pagine nuove o cambiate (confronta le impronte con `/indexnow.json` del deploy precedente). Anteprime e branch non inviano nulla.
+- Chiave pubblica in `public/<chiave>.txt` (non è un segreto). Se si cambia la chiave, cambiarla anche nel plugin.
+- Google non usa IndexNow: per Google restano sitemap e Search Console.
+
 ## 2026-11-16 · Copy "chiarezza" approvato dal titolare
 - Titolo home nuovo: "Il software su misura / per come lavora la tua azienda." (via "Porta un'idea."); sottotitolo con gestionali, app e AI per chi ha un'azienda e per chi la sta avviando.
 - "Forward Deployed Engineer" non si usa più nei testi visibili: diventa "Sviluppatore in azienda" (EN "Developer inside your company", FR "Développeur dans votre entreprise", DE "Entwickler in Ihrem Unternehmen"). Resta solo in `knowsAbout` del JSON-LD, in `llms.txt` tra parentesi e nel prompt del Lab.
