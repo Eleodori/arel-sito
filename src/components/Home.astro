@@ -40,10 +40,11 @@ const more = (id) => (svcUrl(lang, id) ? { href: svcUrl(lang, id), label: findSv
 </g>
 </svg></a>
     <nav class="nav-links" aria-label={T.nav_aria}>
-      <a href="#soluzioni" >{T.nav_sol}</a>
+      <a href={HUB[lang]}>{U.services}</a>
       <a href="#lab" >{T.nav_lab}</a>
       <a href="#metodo" >{T.nav_method}</a>
       <a href="#faq" >{T.nav_faq}</a>
+      {lang === 'it' && <a class="nav-new" href="/servizi/formazione-ai-act/">Formazione AI Act</a>}
     </nav>
     <div class="nav-right">
       <LangSwitch lang={lang} sub="" />
@@ -58,6 +59,7 @@ const more = (id) => (svcUrl(lang, id) ? { href: svcUrl(lang, id), label: findSv
   <section class="hero" data-orb="hero">
     <div class="wrap hero-grid">
       <div class="hero-mark" id="heroMark" aria-hidden="true"><div class="poster poster-m"><div class="sw"><svg viewBox="0 0 512 512" aria-hidden="true"><use href="#archev-g"/></svg><svg class="tw tw1" viewBox="0 0 512 512" aria-hidden="true"><use href="#archev-1"/></svg><svg class="tw tw2" viewBox="0 0 512 512" aria-hidden="true"><use href="#archev-2"/></svg><svg class="tw tw3" viewBox="0 0 512 512" aria-hidden="true"><use href="#archev-3"/></svg></div></div></div>
+      {lang === 'it' && <a class="hero-news" href="/servizi/formazione-ai-act/"><b>Nuovo</b><span>Formazione AI Act per il tuo team</span><span aria-hidden="true">→</span></a>}
       <p class="eyebrow" >{T.hero_eyebrow}</p>
       <h1 class="hero-title"><span set:html={K('hero_l1')}></span> <span class="accent" set:html={K('hero_l2')}></span></h1>
       <p class="hero-sub" set:html={T.hero_sub}></p>
