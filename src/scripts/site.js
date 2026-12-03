@@ -121,10 +121,15 @@ function jumpToHash(){
   const el = id && document.getElementById(id);
   if (!el || userMoved) return;
   if (window.ScrollTrigger) ScrollTrigger.refresh();
-  const nav = document.querySelector('.nav');
+  const navH = (document.querySelector('.nav') || {}).offsetHeight || 0;
+  // se la sezione ha un riquadro principale (data-jump, es. il modulo contatti) lo centriamo nello schermo
+  // quando ci sta per intero, altrimenti lo allineiamo sotto il menu
+  const box = el.querySelector('[data-jump]');
+  const r = (box || el).getBoundingClientRect(), free = innerHeight - navH - r.height;
+  const gap = box ? (free > 0 ? free / 2 : 16) : 0;
   const root = document.documentElement, prev = root.style.scrollBehavior;
   root.style.scrollBehavior = 'auto';
-  scrollTo(0, el.getBoundingClientRect().top + scrollY - (nav ? nav.offsetHeight : 0));
+  scrollTo(0, r.top + scrollY - navH - gap);
   root.style.scrollBehavior = prev;
 }
 
