@@ -475,3 +475,14 @@ footer{border-top:1px solid var(--line);padding-block:56px calc(40px + env(safe-
 /* parole lunghe (soprattutto tedesco) nelle pagine servizio: sillabazione e a capo di sicurezza */
 .svc :is(h1,h2,h3,.price-k,.svc-go,.crumbs){overflow-wrap:break-word}
 :lang(de) .svc :is(h1,h2,h3,.price-k,.svc-list li,.eyebrow){hyphens:auto;-webkit-hyphens:auto}
+
+/* link formazione AI Act (solo it): voce di menu e avviso nell'hero */
+.nav-links a.nav-new{color:var(--accent2)}
+.nav-links a.nav-new:hover{color:var(--text)}
+.hero-news{justify-self:start;display:inline-flex;align-items:center;gap:10px;max-width:100%;padding:5px 14px 5px 5px;border:1px solid rgba(91,141,239,.4);border-radius:999px;background:rgba(10,18,38,.55);font-size:14px;font-weight:600;color:var(--text);text-decoration:none;transition:background .2s,border-color .2s}
+.hero-news:hover{background:rgba(91,141,239,.18);border-color:var(--accent)}
+.hero-news b{flex:none;padding:3px 10px;border-radius:999px;background:var(--accent);color:var(--ink);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+@media (min-width:981px) and (max-width:1120px){.nav-links{gap:20px}}
+
+/* su tablet e telefono resta visibile solo la prima voce del menu (Servizi) */
+@media (max-width:980px){.nav-links{display:flex}.nav-links a:not(:first-child){display:none}.nav-links + .nav-right{margin-left:0}}

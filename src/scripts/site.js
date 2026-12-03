@@ -105,8 +105,9 @@ function boot(){
   idle(() => {
     loadScript('/assets/vendor/gsap.min.js')
       .then(() => loadScript('/assets/vendor/ScrollTrigger.min.js'))
-      .then(initScroll).catch(() => {});
+      .then(initScroll).then(jumpToHash).catch(() => {});
   });
+  jumpToHash();
   // 3D mark: lightweight WebGL (no library). Starts on the first touch/scroll/mouse move
   let started = false;
   const EV = ['pointerdown','touchstart','scroll','keydown','mousemove','wheel'];
@@ -119,7 +120,30 @@ function boot(){
   // auto-start after a few seconds: creating the WebGL context early would slow the first load on devices without a GPU
   setTimeout(() => idle(start3d), 4500);
 }
+// Arrivo da un'altra pagina con un'ancora (es. /#contatti dalle pagine servizio): il salto nativo del browser
+// è "smooth" e si interrompe mentre la pagina si carica e GSAP aggiunge le sezioni fissate. Lo rifacciamo
+// istantaneo dopo il caricamento e dopo l'avvio delle animazioni, a meno che l'utente abbia già scrollato.
+let userMoved = false;
+['wheel','touchstart','keydown'].forEach(ev => addEventListener(ev, () => { userMoved = true; }, { once:true, passive:true }));
+function jumpToHash(){
+  const id = decodeURIComponent(location.hash.slice(1));
+  const el = id && document.getElementById(id);
+  if (!el || userMoved) return;
+  if (window.ScrollTrigger) ScrollTrigger.refresh();
+  const navH = (document.querySelector('.nav') || {}).offsetHeight || 0;
+  // se la sezione ha un riquadro principale (data-jump, es. il modulo contatti) lo centriamo nello schermo
+  // quando ci sta per intero, altrimenti lo allineiamo sotto il menu
+  const box = el.querySelector('[data-jump]');
+  const r = (box || el).getBoundingClientRect(), free = innerHeight - navH - r.height;
+  const gap = box ? (free > 0 ? free / 2 : 16) : 0;
+  const root = document.documentElement, prev = root.style.scrollBehavior;
+  root.style.scrollBehavior = 'auto';
+  scrollTo(0, r.top + scrollY - navH - gap);
+  root.style.scrollBehavior = prev;
+}
+
 if (document.readyState === 'complete') boot(); else addEventListener('load', boot);
+
 
 function initScroll(){
   if (!window.gsap || !window.ScrollTrigger || REDUCE) return;
