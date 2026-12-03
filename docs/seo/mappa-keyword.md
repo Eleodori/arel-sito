@@ -31,6 +31,7 @@ Decisione del 21/10/2026: WooCommerce e PrestaShop non hanno pagine separate. St
 | 4 | `/servizi/agenti-ai-automazioni/` | fatta (22/10/2026): esempio Lab AI, costi AI a parte |
 | 5 | `/servizi/migrazione-ecommerce/` | fatta (22/10/2026) |
 | 6 | `/servizi/sviluppo-app/` | fatta (22/10/2026): punto di forza web app e PWA |
+| 7 | `/servizi/formazione-ai-act/` | fatta (03/12/2026), solo italiano: corso art. 4 AI Act + D.Lgs. 179/2026. Keyword: formazione AI Act, corso AI Act aziende, formazione obbligatoria intelligenza artificiale, alfabetizzazione IA |
 
 ## Pagina Servizi e traduzioni (22/10/2026)
 
@@ -45,6 +46,8 @@ Decisione del 21/10/2026: WooCommerce e PrestaShop non hanno pagine separate. St
 | Gestionale su misura | 3.500 € | 20.000 € | 2 mesi |
 | E-commerce (WooCommerce o PrestaShop) | 3.000 € | 9.000 € | 2 mesi |
 | Sito vetrina (solo su Google Business, non sul sito) | 600 € | — | — |
+| Formazione AI Act online (mezza giornata / giornata intera, a persona, 3-8 partecipanti) | 60 € | 110 € | — |
+| Formazione AI Act in presenza, solo Umbria | +25% | | |
 | Modulo PrestaShop su misura | 150 € | 1.000 € | 1 mese |
 | Integrazione e-commerce ↔ gestionale o Amazon | 500 € | 2.000 € | 1 mese |
 | Gestione Amazon (canone mensile) | 150 € | 500 € | — |

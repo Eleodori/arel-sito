@@ -30,7 +30,7 @@ export const UI = {
   it: {
     crumbs: 'Percorso', home: 'Home', services: 'Servizi', allServices: 'Tutti i servizi', more: 'prezzi e tempi',
     cta: "Richiedi l'analisi gratuita", priceLink: 'Quanto costa', factors: 'Cosa fa variare il prezzo', how: 'Come lavoriamo',
-    sep: ': ', faq: 'Domande frequenti', related: 'Altri servizi', lab: 'Prova il Lab AI', country: 'Italia', from: 'da', month: '/ mese',
+    sep: ': ', faq: 'Domande frequenti', related: 'Altri servizi', lab: 'Prova il Lab AI', country: 'Italia', from: 'da', month: '/ mese', person: 'a persona',
     steps: [
       ['Analisi gratuita', '30 minuti con uno sviluppatore: capiamo cosa ti serve e qual è la strada giusta.'],
       ['Preventivo scritto', 'Funzioni, fasi, tempi e costi messi nero su bianco. Il preventivo è gratuito.'],
@@ -49,7 +49,7 @@ export const UI = {
   en: {
     crumbs: 'Breadcrumb', home: 'Home', services: 'Services', allServices: 'All services', more: 'prices and timelines',
     cta: 'Request a free analysis', priceLink: 'Pricing', factors: 'What affects the price', how: 'How we work',
-    sep: ': ', faq: 'Frequently asked questions', related: 'Other services', lab: 'Try the AI Lab', country: 'Italy', from: 'from', month: '/ month',
+    sep: ': ', faq: 'Frequently asked questions', related: 'Other services', lab: 'Try the AI Lab', country: 'Italy', from: 'from', month: '/ month', person: 'per person',
     steps: [
       ['Free analysis', '30 minutes with a developer: we work out what you need and the right route.'],
       ['Written quote', 'Features, phases, timelines and costs in black and white. The quote is free.'],
@@ -68,7 +68,7 @@ export const UI = {
   fr: {
     crumbs: 'Fil d’Ariane', home: 'Accueil', services: 'Services', allServices: 'Tous les services', more: 'prix et délais',
     cta: 'Demander l’analyse gratuite', priceLink: 'Tarifs', factors: 'Ce qui fait varier le prix', how: 'Notre méthode',
-    sep: '\u00a0: ', faq: 'Questions fréquentes', related: 'Autres services', lab: 'Essayer le Lab IA', country: 'Italie', from: 'dès', month: '/ mois',
+    sep: '\u00a0: ', faq: 'Questions fréquentes', related: 'Autres services', lab: 'Essayer le Lab IA', country: 'Italie', from: 'dès', month: '/ mois', person: 'par personne',
     steps: [
       ['Analyse gratuite', '30 minutes avec un développeur : nous voyons ce dont vous avez besoin et la bonne voie.'],
       ['Devis écrit', 'Fonctions, étapes, délais et coûts noir sur blanc. Le devis est gratuit.'],
@@ -87,7 +87,7 @@ export const UI = {
   de: {
     crumbs: 'Brotkrümelnavigation', home: 'Startseite', services: 'Leistungen', allServices: 'Alle Leistungen', more: 'Preise und Dauer',
     cta: 'Kostenlose Analyse anfragen', priceLink: 'Preise', factors: 'Was den Preis beeinflusst', how: 'So arbeiten wir',
-    sep: ': ', faq: 'Häufige Fragen', related: 'Weitere Leistungen', lab: 'KI-Lab ausprobieren', country: 'Italien', from: 'ab', month: '/ Monat',
+    sep: ': ', faq: 'Häufige Fragen', related: 'Weitere Leistungen', lab: 'KI-Lab ausprobieren', country: 'Italien', from: 'ab', month: '/ Monat', person: 'pro Person',
     steps: [
       ['Kostenlose Analyse', '30 Minuten mit einem Entwickler: Wir klären, was Sie brauchen und welcher Weg der richtige ist.'],
       ['Schriftliches Angebot', 'Funktionen, Phasen, Dauer und Kosten schwarz auf weiß. Das Angebot ist kostenlos.'],

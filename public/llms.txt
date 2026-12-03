@@ -38,6 +38,7 @@ Elenco con prezzi di partenza: [Servizi](https://arelgroup.it/servizi/). Le stes
 - [Agenti AI e automazioni](https://arelgroup.it/servizi/agenti-ai-automazioni/): chatbot per sito e WhatsApp, agenti su email e documenti, smistamento richieste, automazioni n8n e Make, integrazioni API su misura, report automatici; esempio: il Lab AI del sito. Prezzi: sviluppo 1.500–5.000 € IVA esclusa, circa 2 mesi; consumo dei modelli AI e abbonamenti pagati a parte dal cliente.
 - [Migrazione e-commerce](https://arelgroup.it/servizi/migrazione-ecommerce/): da Magento, Shopify o tra WooCommerce e PrestaShop; prodotti, clienti, ordini, contenuti e redirect 301 per la SEO; aggiornamento di vecchie versioni di PrestaShop. Prezzi: 1.000–3.500 € IVA esclusa, circa 2 mesi.
 - [Sviluppo app su misura](https://arelgroup.it/servizi/sviluppo-app/): web app e PWA (punto di forza), app iOS e Android native o ibride, app per il team e per i clienti, collegate a gestionale, e-commerce, CRM e AI. Prezzi: 2.000–10.000 € IVA esclusa, prima versione in circa 2 mesi.
+- [Formazione AI Act](https://arelgroup.it/servizi/formazione-ai-act/): corso pratico di alfabetizzazione sull'intelligenza artificiale per il personale (art. 4 AI Act, come modificato dal Regolamento UE 2026/1744) con riferimenti al D.Lgs. 179/2026. Online in diretta in tutta Italia, in presenza in Umbria (+25%). Mezza giornata 60 € e giornata intera 110 € a persona IVA esclusa, da 3 a 8 partecipanti, attestato di partecipazione.
 
 ## Lavori
 

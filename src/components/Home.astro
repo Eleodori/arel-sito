@@ -315,6 +315,7 @@ const more = (id) => (svcUrl(lang, id) ? { href: svcUrl(lang, id), label: findSv
       </div>
       <div><p class="fh" >{T.fh1}</p><ul>
         {U && <li><a href={HUB[lang]}>{U.allServices}</a></li>}
+        {lang === 'it' && <li><a href="/servizi/formazione-ai-act/">Formazione AI Act</a></li>}
         <li><a href={svc('gestionale-su-misura')} >{T.fl4}</a></li>
         <li><a href={svc('agenti-ai-automazioni')} >{T.fl3}</a></li>
         <li><a href="#fde" >{T.fl9}</a></li>

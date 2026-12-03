@@ -19,6 +19,22 @@ const [pMin, pMax] = s.price.range;
 const steps = s.steps || U.steps;
 const related = (s.related || []).map((id) => findSvc(lang, id)).filter(Boolean);
 const alts = svcAlternates(s.id);
+const org = { '@type': 'Organization', '@id': SITE + '/#org', name: 'Arel Group', url: SITE + '/' };
+// Corsi (es. formazione AI Act): nodo Course con edizioni online/in presenza per i risultati "corsi" di Google
+const course = s.course && {
+  '@type': 'Course',
+  '@id': url + '#course',
+  name: s.name,
+  description: s.lead,
+  url,
+  inLanguage: lang,
+  provider: org,
+  offers: s.course.workloads.map(([, price]) => ({ '@type': 'Offer', category: 'Paid', price, priceCurrency: 'EUR' })),
+  hasCourseInstance: [
+    ...s.course.workloads.map(([w]) => ({ '@type': 'CourseInstance', courseMode: 'Online', courseWorkload: w, inLanguage: lang })),
+    { '@type': 'CourseInstance', courseMode: 'Onsite', courseWorkload: s.course.workloads[0][0], location: { '@type': 'Place', name: s.course.onsite, address: { '@type': 'PostalAddress', addressRegion: s.course.onsite, addressCountry: 'IT' } } },
+  ],
+};
 const jsonld = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -31,7 +47,7 @@ const jsonld = {
       url,
       inLanguage: lang,
       areaServed: { '@type': 'Country', name: U.country },
-      provider: { '@type': 'Organization', '@id': SITE + '/#org', name: 'Arel Group', url: SITE + '/' },
+      provider: org,
       offers: {
         '@type': 'Offer',
         priceCurrency: 'EUR',
@@ -52,6 +68,7 @@ const jsonld = {
       inLanguage: lang,
       mainEntity: s.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
     },
+    ...(course ? [course] : []),
   ],
 };
 ---
@@ -67,7 +84,7 @@ const jsonld = {
       <p class="svc-lead">{s.lead}</p>
       <p class="svc-lead2">{s.lead2}</p>
       <div class="svc-ctas">
-        <a class="btn btn-primary" href={home + '#contatti'}><span>{U.cta}</span><span class="arr">→</span></a>
+        <a class="btn btn-primary" href={home + '#contatti'}><span>{s.ctaLabel || U.cta}</span><span class="arr">→</span></a>
         <a class="btn btn-ghost" href="#prezzi">{U.priceLink}</a>
       </div>
     </div>
@@ -97,7 +114,7 @@ const jsonld = {
   <section class="svc-sec" id="prezzi"><div class="wrap">
     <h2 set:html={kernHtml(s.priceTitle)}></h2>
     <div class="svc-price">{s.price.boxes.map(([k, v, n]) => <div class="price-box"><p class="price-k">{k}</p><p class="price-v">{v.replace(/ €/g, ' €')}</p><p class="price-n">{n}</p></div>)}</div>
-    <h3 class="svc-h3">{U.factors}</h3>
+    <h3 class="svc-h3">{s.price.factorsTitle || U.factors}</h3>
     <ul class="svc-list">{s.price.factors.map((x) => <li>{x}</li>)}</ul>
   </div></section>
 
@@ -121,7 +138,7 @@ const jsonld = {
       <h2 set:html={kernHtml(s.cta[0])}></h2>
       <p class="svc-p">{s.cta[1]}</p>
       <div class="svc-ctas">
-        <a class="btn btn-primary" href={home + '#contatti'}><span>{U.cta}</span><span class="arr">→</span></a>
+        <a class="btn btn-primary" href={home + '#contatti'}><span>{s.ctaLabel || U.cta}</span><span class="arr">→</span></a>
         <a class="btn btn-ghost" href={home + '#lab'}>{U.lab}</a>
       </div>
     </div>

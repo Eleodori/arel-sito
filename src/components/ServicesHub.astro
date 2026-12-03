@@ -58,7 +58,7 @@ const jsonld = {
       <a class="svc-card svc-link" href={svcPath(lang, s)}>
         <h2 class="hub-t">{s.name}</h2>
         <p>{s.summary}</p>
-        <p class="hub-price">{U.from} {priceFrom(lang, s.price.range[0])}{s.perMonth && <> {U.month}</>}</p>
+        <p class="hub-price">{U.from} {priceFrom(lang, s.price.range[0])}{s.perMonth && <> {U.month}</>}{s.perPerson && <> {U.person}</>}</p>
         <span class="svc-go">{H.card} <span aria-hidden="true">→</span></span>
       </a>
     ))}</div>
