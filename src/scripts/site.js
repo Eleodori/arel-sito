@@ -96,8 +96,9 @@ function boot(){
   idle(() => {
     loadScript('/assets/vendor/gsap.min.js')
       .then(() => loadScript('/assets/vendor/ScrollTrigger.min.js'))
-      .then(initScroll).catch(() => {});
+      .then(initScroll).then(jumpToHash).catch(() => {});
   });
+  jumpToHash();
   // 3D mark: lightweight WebGL (no library). Starts on the first touch/scroll/mouse move
   let started = false;
   const EV = ['pointerdown','touchstart','scroll','keydown','mousemove','wheel'];
@@ -110,7 +111,25 @@ function boot(){
   // auto-start after a few seconds: creating the WebGL context early would slow the first load on devices without a GPU
   setTimeout(() => idle(start3d), 4500);
 }
+// Arrivo da un'altra pagina con un'ancora (es. /#contatti dalle pagine servizio): il salto nativo del browser
+// è "smooth" e si interrompe mentre la pagina si carica e GSAP aggiunge le sezioni fissate. Lo rifacciamo
+// istantaneo dopo il caricamento e dopo l'avvio delle animazioni, a meno che l'utente abbia già scrollato.
+let userMoved = false;
+['wheel','touchstart','keydown'].forEach(ev => addEventListener(ev, () => { userMoved = true; }, { once:true, passive:true }));
+function jumpToHash(){
+  const id = decodeURIComponent(location.hash.slice(1));
+  const el = id && document.getElementById(id);
+  if (!el || userMoved) return;
+  if (window.ScrollTrigger) ScrollTrigger.refresh();
+  const nav = document.querySelector('.nav');
+  const root = document.documentElement, prev = root.style.scrollBehavior;
+  root.style.scrollBehavior = 'auto';
+  scrollTo(0, el.getBoundingClientRect().top + scrollY - (nav ? nav.offsetHeight : 0));
+  root.style.scrollBehavior = prev;
+}
+
 if (document.readyState === 'complete') boot(); else addEventListener('load', boot);
+
 
 function initScroll(){
   if (!window.gsap || !window.ScrollTrigger || REDUCE) return;
