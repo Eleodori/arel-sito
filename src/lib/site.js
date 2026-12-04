@@ -10,4 +10,5 @@ export const WHATSAPP = '393270763344';
 export const waLink = (text) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
 // Profili ufficiali di Arel Group su altri siti (sameAs nei dati strutturati): aiutano Google, Bing e le AI
 // a capire che sono la stessa azienda. Solo profili reali e attivi.
-export const SAME_AS = [];
+export const LINKEDIN = 'https://www.linkedin.com/in/arelgroup/';
+export const SAME_AS = [LINKEDIN];

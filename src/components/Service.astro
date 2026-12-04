@@ -7,7 +7,7 @@ import Logo from './Logo.astro';
 import LangSwitch from './LangSwitch.astro';
 import { I18N, kernHtml, langPath } from '../i18n/index.js';
 import { UI, HUB, svcPath, findSvc, svcAlternates, switchHrefs, priceFrom, UPDATED, dateLabel } from '../data/services.js';
-import { SITE, LIVE, waLink, SAME_AS } from '../lib/site.js';
+import { SITE, LIVE, waLink, SAME_AS, LINKEDIN } from '../lib/site.js';
 interface Props { s: any; lang: string }
 const { s, lang } = Astro.props;
 const T = I18N[lang];
@@ -169,7 +169,7 @@ const jsonld = {
   </div></section>
 </main>
 <footer><div class="wrap"><div class="foot-bottom">
-  <span>© 2026 AREL GROUP S.R.L.S. · {T.vat_label} 04043580549 · Via di Ponente 37, 06132 Perugia (PG) · <a href="mailto:info@arelgroup.it">info@arelgroup.it</a></span>
+  <span>© 2026 AREL GROUP S.R.L.S. · {T.vat_label} 04043580549 · Via di Ponente 37, 06132 Perugia (PG) · <a href="mailto:info@arelgroup.it">info@arelgroup.it</a> · <a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a></span>
   <span>{!LIVE && <><span>{T.foot_proto}</span> · </>}<a href={langPath(lang, 'privacy/')}>{T.privacy_link}</a> · <button type="button" class="linkbtn" data-ck-open>{T.ck_prefs}</button></span>
 </div></div></footer>
 </Base>

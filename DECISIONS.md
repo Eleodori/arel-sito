@@ -1,5 +1,9 @@
 # DECISIONS
 
+## 2026-12-04 · Immagini di anteprima per lingua e LinkedIn
+- Immagini Open Graph rifatte con il titolo attuale, una per lingua: `public/og/home-it|en|fr|de.png` (1200×630). `Base.astro` usa quella della lingua della pagina. `home.png` resta (copia di quella italiana) per le anteprime già salvate altrove.
+- LinkedIn (`LINKEDIN` in `src/lib/site.js`): link nel footer di home, pagina Servizi e pagine servizio, e in `sameAs` dei dati strutturati.
+
 ## 2026-12-03 · "In breve" e data di aggiornamento nelle pagine servizio
 - Sotto i bottoni dell'hero: riquadro "In breve" (Cosa / Prezzo / Dove) in tutte le lingue. È la risposta diretta che Bing, Copilot e Google citano più volentieri.
 - "Aggiornato il …" visibile + nodo WebPage con `dateModified` nel JSON-LD. Le date stanno in `UPDATED` di `src/data/services.js`: aggiornarle quando si cambia il testo di una pagina (non a ogni build, altrimenti la data perde valore).
