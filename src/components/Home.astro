@@ -2,7 +2,7 @@
 // Home in una lingua. Le pagine /, /en/, /fr/, /de/ la usano con lang diverso.
 import Base from '../layouts/Base.astro';
 import LangSwitch from './LangSwitch.astro';
-import { LIVE, waLink } from '../lib/site.js';
+import { LIVE, waLink, LINKEDIN } from '../lib/site.js';
 import { I18N, langPath, kernHtml, clientStrings, homeLd } from '../i18n/index.js';
 import { svcUrl, findSvc, UI, HUB } from '../data/services.js';
 interface Props { lang: string }
@@ -348,6 +348,7 @@ const more = (id) => (svcUrl(lang, id) ? { href: svcUrl(lang, id), label: findSv
         <li><a href="tel:+393270763344">+39 327 076 3344</a></li>
         <li><a href="tel:+393791043810">+39 379 104 3810</a></li>
         <li><a href={wa} target="_blank" rel="noopener">{T.wa_label}</a></li>
+        <li><a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a></li>
       </ul></div>
     </div>
     <div class="foot-bottom">
