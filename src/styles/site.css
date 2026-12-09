@@ -496,3 +496,7 @@ footer{border-top:1px solid var(--line);padding-block:56px calc(40px + env(safe-
 .svc-brief dd{margin:0;color:var(--text);font-size:15.5px;line-height:1.5}
 .svc-updated{margin-top:14px;font-size:13.5px;color:var(--muted)}
 @media (max-width:520px){.svc-brief div{grid-template-columns:1fr;gap:4px}}
+
+/* badge di verifica TechBehemoths nel footer della home (altezza fissa: niente spostamenti al caricamento) */
+.tb-badge{display:inline-flex;align-items:center;height:44px}
+.tb-badge img{height:44px;width:auto}

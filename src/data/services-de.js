@@ -9,13 +9,13 @@ export const SERVICES_DE = [
     "name": "Maßgeschneiderte Unternehmenssoftware",
     "summary": "Aufträge, Lager, Kunden und Projekte in einer Software, die um Ihre Abläufe herum gebaut und mit Ihren vorhandenen Programmen verbunden ist.",
     "title": "Maßgeschneiderte Unternehmenssoftware für KMU · Arel Group",
-    "description": "Maßgeschneiderte Unternehmenssoftware für KMU: Aufträge, Lager und Kunden, verbunden mit Ihren Tools. Ab 3.500 €, erste Version in ca. 2 Monaten.",
+    "description": "Maßgeschneiderte Unternehmenssoftware für KMU: Aufträge, Lager und Kunden, verbunden mit Ihren Tools. Ab 3.500 €, kostenlose 30-Minuten-Analyse.",
     "h1": [
       "Maß­ge­schnei­der­te Unter­neh­mens­soft­ware,",
       "gebaut um Ihre Abläufe."
     ],
     "lead": "Maßgeschneiderte Unternehmenssoftware wird um die Art herum gebaut, wie Ihr Unternehmen tatsächlich arbeitet: Aufträge, Lager, Kunden, Projekte, Preislisten. Nicht Sie passen sich einem Programm für alle an, sondern das Programm passt sich Ihnen an und wächst mit Ihrem Unternehmen.",
-    "lead2": "Wir entwickeln webbasierte Unternehmenssoftware für KMU: von Grund auf oder neben den Programmen, die Sie bereits nutzen. Wir verbinden sie mit Ihrem bestehenden ERP, Ihrem CRM, Ihrem Onlineshop und Ihren Excel-Dateien, sodass jedes System seine Aufgabe behält und die Daten ohne Copy-and-paste zwischen ihnen fließen. Die erste Version ist in etwa 2 Monaten im Einsatz.",
+    "lead2": "Wir entwickeln webbasierte Unternehmenssoftware für KMU: von Grund auf oder neben den Programmen, die Sie bereits nutzen. Wir verbinden sie mit Ihrem bestehenden ERP, Ihrem CRM, Ihrem Onlineshop und Ihren Excel-Dateien, sodass jedes System seine Aufgabe behält und die Daten ohne Copy-and-paste zwischen ihnen fließen.",
     "signs": {
       "title": "Wann sich maßgeschneiderte Software lohnt",
       "items": [
@@ -91,8 +91,8 @@ export const SERVICES_DE = [
         ],
         [
           "Dauer",
-          "ca. 2 Monate",
-          "bis zur ersten Version im Einsatz. Größere Projekte werden in Phasen geliefert, beginnend mit den Funktionen, die am meisten Zeit sparen."
+          "im Angebot",
+          "schriftlich nach der Analyse festgelegt. Größere Projekte werden in Phasen geliefert, beginnend mit den Funktionen, die am meisten Zeit sparen."
         ],
         [
           "Betreuung",
@@ -124,7 +124,7 @@ export const SERVICES_DE = [
       ],
       [
         "Wie lange dauert die Entwicklung?",
-        "Etwa 2 Monate bis zur ersten Version im Einsatz. Bei größeren Projekten beginnen wir mit den Funktionen, die am meisten Zeit sparen, und ergänzen den Rest in Phasen."
+        "Das hängt von den Funktionen ab: Die Dauer halten wir nach der kostenlosen Analyse schriftlich im Angebot fest. Bei größeren Projekten beginnen wir mit den Funktionen, die am meisten Zeit sparen, und ergänzen den Rest in Phasen."
       ],
       [
         "Individualsoftware oder Standardsoftware: Was ist besser?",
@@ -161,7 +161,7 @@ export const SERVICES_DE = [
       "mit allem anderen verbunden."
     ],
     "lead": "E-Commerce-Entwicklung nach Maß beginnt bei der Art, wie Sie verkaufen: Katalog, Preise, Versand, B2B-Kunden, Marktplätze. Statt Plugins und Module anzuhäufen, die sich gegenseitig im Weg stehen, schreiben wir den Code, den Sie brauchen, und verbinden Ihren Shop mit Ihrem ERP, mit Amazon und den anderen Tools, die Sie nutzen.",
-    "lead2": "Wir arbeiten mit WooCommerce und PrestaShop: Wir bauen neue Onlineshops, bringen bestehende in Ordnung und entwickeln individuelle Plugins und Module für KMU in ganz Italien. Ein kompletter Onlineshop ist in etwa 2 Monaten live.",
+    "lead2": "Wir arbeiten mit WooCommerce und PrestaShop: Wir bauen neue Onlineshops, bringen bestehende in Ordnung und entwickeln individuelle Plugins und Module für KMU in ganz Italien.",
     "signs": {
       "title": "Wann Sie einen E-Commerce-Entwickler brauchen",
       "items": [
@@ -237,17 +237,17 @@ export const SERVICES_DE = [
         [
           "E-Commerce",
           "3.000 € – 9.000 €",
-          "zzgl. MwSt., mit WooCommerce oder PrestaShop. Vom schlanken Onlineshop bis zum kompletten Shop mit individuellen Funktionen, in ca. 2 Monaten."
+          "zzgl. MwSt., mit WooCommerce oder PrestaShop. Vom schlanken Onlineshop bis zum kompletten Shop mit individuellen Funktionen."
         ],
         [
           "PrestaShop-Module",
           "150 € – 1.000 €",
-          "zzgl. MwSt. Ein individuelles Modul für eine bestimmte Funktion, in ca. 1 Monat."
+          "zzgl. MwSt. Ein individuelles Modul für eine bestimmte Funktion."
         ],
         [
           "Integrationen",
           "500 € – 2.000 €",
-          "zzgl. MwSt. Anbindung an ERP oder Amazon, in ca. 1 Monat."
+          "zzgl. MwSt. Anbindung an ERP oder Amazon."
         ],
         [
           "Betreuung",
@@ -279,7 +279,7 @@ export const SERVICES_DE = [
       ],
       [
         "Wie lange dauert es?",
-        "Etwa 2 Monate für einen kompletten Onlineshop; eine einfachere Website ist früher fertig. Eine Anbindung an ERP oder Amazon dauert etwa 1 Monat."
+        "Das hängt von Funktionen und Anbindungen ab: Die Dauer halten wir nach der kostenlosen Analyse schriftlich im Angebot fest. Eine einfachere Website ist früher fertig als ein kompletter Onlineshop."
       ],
       [
         "WooCommerce oder PrestaShop: Was ist besser?",
@@ -398,7 +398,7 @@ export const SERVICES_DE = [
         [
           "Anbindungen",
           "500 € – 2.000 €",
-          "zzgl. MwSt., einmalig. Amazon verbunden mit Ihrem Onlineshop oder ERP, in ca. 1 Monat."
+          "zzgl. MwSt., einmalig. Amazon verbunden mit Ihrem Onlineshop oder ERP."
         ],
         [
           "Erstanalyse",
@@ -480,7 +480,7 @@ export const SERVICES_DE = [
       "die in Ihren Abläufen arbeiten."
     ],
     "lead": "Ein KI-Agent für Unternehmen ist eine Software, die mit künstlicher Intelligenz eine bestimmte Aufgabe für Sie erledigt: Kunden antworten, E-Mails und Dokumente lesen, Daten auslesen, Antworten vorbereiten. Wir verbinden ihn mit den Tools, die Sie bereits nutzen, damit sich wiederkehrende Arbeit von selbst erledigt und sich Ihr Team um den Rest kümmern kann.",
-    "lead2": "Wir entwickeln Chatbots für Website und WhatsApp, Agenten für E-Mails und Dokumente und die Automatisierung von Geschäftsprozessen mit n8n, Make oder eigenem Code. Der erste Agent ist in etwa 2 Monaten im Einsatz.",
+    "lead2": "Wir entwickeln Chatbots für Website und WhatsApp, Agenten für E-Mails und Dokumente und die Automatisierung von Geschäftsprozessen mit n8n, Make oder eigenem Code.",
     "signs": {
       "title": "Wann ein KI-Agent den Unterschied macht",
       "items": [
@@ -560,8 +560,8 @@ export const SERVICES_DE = [
         ],
         [
           "Dauer",
-          "ca. 2 Monate",
-          "von der ersten Analyse bis zum Agenten im Einsatz, getestet mit Ihren echten Daten."
+          "im Angebot",
+          "schriftlich nach der Analyse festgelegt, vor dem Start mit Ihren echten Daten getestet."
         ],
         [
           "Nutzungskosten",
@@ -593,7 +593,7 @@ export const SERVICES_DE = [
       ],
       [
         "Wie lange dauert es?",
-        "Etwa 2 Monate von der ersten Analyse bis zum Agenten im Einsatz, vor dem Start mit Ihren echten Daten getestet."
+        "Das hängt von der zu automatisierenden Arbeit ab: Die Dauer halten wir nach der kostenlosen Analyse schriftlich im Angebot fest. Vor dem Start wird der Agent mit Ihren echten Daten getestet."
       ],
       [
         "Was ist der Unterschied zwischen Automatisierung und KI-Agent?",
@@ -630,7 +630,7 @@ export const SERVICES_DE = [
       "geplant, damit Daten und Besucher bleiben."
     ],
     "lead": "Eine E-Commerce-Migration bringt Ihren Onlineshop von einer Plattform auf eine andere, zum Beispiel von Magento zu WooCommerce oder von PrestaShop zu WooCommerce, und nimmt Produkte, Kunden, Bestellungen und Seitenadressen mit. Gut gemacht, merken Ihre Kunden kaum etwas und Google findet Sie weiterhin.",
-    "lead2": "Wir migrieren zu WooCommerce und PrestaShop von Magento, Shopify und zwischen beiden und aktualisieren alte PrestaShop-Versionen. Eine komplette Migration dauert etwa 2 Monate.",
+    "lead2": "Wir migrieren zu WooCommerce und PrestaShop von Magento, Shopify und zwischen beiden und aktualisieren alte PrestaShop-Versionen.",
     "signs": {
       "title": "Wann sich eine Migration lohnt",
       "items": [
@@ -706,8 +706,8 @@ export const SERVICES_DE = [
         ],
         [
           "Dauer",
-          "ca. 2 Monate",
-          "für eine komplette Migration, vor der Umstellung getestet."
+          "im Angebot",
+          "schriftlich nach der Analyse festgelegt; die Migration wird vor der Umstellung getestet."
         ],
         [
           "Betreuung",
@@ -756,7 +756,7 @@ export const SERVICES_DE = [
       ],
       [
         "Wie lange dauert es?",
-        "Etwa 2 Monate für eine komplette Migration. Der neue Shop wird separat vorbereitet und geht erst online, wenn er fertig und getestet ist."
+        "Das hängt von der Zahl der Produkte, Bestellungen und Inhalte ab: Die Dauer halten wir nach der kostenlosen Analyse schriftlich im Angebot fest. Der neue Shop wird separat vorbereitet und geht erst online, wenn er fertig und getestet ist."
       ],
       [
         "Verlieren wir unsere Google-Positionen?",
@@ -787,13 +787,13 @@ export const SERVICES_DE = [
     "name": "App-Entwicklung nach Maß",
     "summary": "Web-Apps und PWAs, unsere Stärke, sowie native oder hybride iOS- und Android-Apps, verbunden mit Ihren Systemen.",
     "title": "App-Entwicklung nach Maß, Web-Apps und PWAs · Arel Group",
-    "description": "App-Entwicklung nach Maß: Web-Apps, PWAs und native oder hybride iOS- und Android-Apps. Ab 2.000 € zzgl. MwSt., erste Version in ca. 2 Monaten.",
+    "description": "App-Entwicklung nach Maß: Web-Apps, PWAs und native oder hybride iOS- und Android-Apps. Ab 2.000 € zzgl. MwSt., kostenlose 30-Minuten-Analyse.",
     "h1": [
       "App-Entwicklung nach Maß,",
       "für Browser und Smartphone."
     ],
     "lead": "App-Entwicklung nach Maß heißt, ein Werkzeug für Ihre Arbeit oder Ihre Kunden zu bauen, statt sich an eine App für alle anzupassen. Das kann eine Web-App im Browser sein, eine PWA, die sich ohne App Store auf dem Handy installieren lässt, oder eine App für iOS und Android.",
-    "lead2": "Web-Apps und PWAs sind unsere Stärke: ein einziges Produkt für Computer, Tablet und Smartphone, günstiger als zwei getrennte Apps und sofort aktualisiert. Wenn die App Stores nötig sind, entwickeln wir native oder hybride Apps für iOS und Android. Die erste Version ist in etwa 2 Monaten im Einsatz.",
+    "lead2": "Web-Apps und PWAs sind unsere Stärke: ein einziges Produkt für Computer, Tablet und Smartphone, günstiger als zwei getrennte Apps und sofort aktualisiert. Wenn die App Stores nötig sind, entwickeln wir native oder hybride Apps für iOS und Android.",
     "signs": {
       "title": "Wann sich eine App nach Maß lohnt",
       "items": [
@@ -869,8 +869,8 @@ export const SERVICES_DE = [
         ],
         [
           "Dauer",
-          "ca. 2 Monate",
-          "bis zur ersten Version im Einsatz. Größere Apps werden in Phasen geliefert."
+          "im Angebot",
+          "schriftlich nach der Analyse festgelegt. Größere Apps werden in Phasen geliefert."
         ],
         [
           "Betreuung",
@@ -901,7 +901,7 @@ export const SERVICES_DE = [
       ],
       [
         "Wie lange dauert es?",
-        "Etwa 2 Monate bis zur ersten Version im Einsatz. Bei größeren Apps beginnen wir mit den wichtigsten Funktionen und ergänzen den Rest in Phasen."
+        "Das hängt von den Funktionen ab: Die Dauer halten wir nach der kostenlosen Analyse schriftlich im Angebot fest. Bei größeren Apps beginnen wir mit den wichtigsten Funktionen und ergänzen den Rest in Phasen."
       ],
       [
         "Was ist der Unterschied zwischen Web-App, PWA und nativer App?",

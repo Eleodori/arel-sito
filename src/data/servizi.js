@@ -10,10 +10,10 @@ export const SERVIZI = [
     name: 'Gestionale su misura',
     summary: "Ordini, magazzino, clienti e commesse in un software costruito sui tuoi processi e collegato ai programmi che usi già.",
     title: 'Gestionale su misura per PMI · Arel Group',
-    description: 'Software gestionale su misura per PMI: ordini, magazzino e clienti, collegato ai programmi che usi già. Da 3.500 €, prima versione in circa 2 mesi.',
+    description: 'Software gestionale su misura per PMI: ordini, magazzino e clienti, collegato ai programmi che usi già. Da 3.500 €, analisi gratuita di 30 minuti.',
     h1: ['Gestionale su misura,', 'costruito sui tuoi processi.'],
     lead: "Un gestionale su misura è un software creato attorno a come lavora la tua azienda: ordini, magazzino, clienti, commesse, listini. Non sei tu ad adattarti a un programma pensato per tutti: è il programma ad adattarsi a te, e cresce insieme all'azienda.",
-    lead2: "Sviluppiamo gestionali web per PMI di tutta Italia: da zero, oppure accanto ai programmi che usi già. Li colleghiamo al gestionale che hai oggi, al CRM, all'e-commerce e ai file Excel, così ogni sistema continua a fare il suo lavoro e i dati passano dall'uno all'altro senza copiarli a mano. La prima versione è in uso in circa 2 mesi.",
+    lead2: "Sviluppiamo gestionali web per PMI di tutta Italia: da zero, oppure accanto ai programmi che usi già. Li colleghiamo al gestionale che hai oggi, al CRM, all'e-commerce e ai file Excel, così ogni sistema continua a fare il suo lavoro e i dati passano dall'uno all'altro senza copiarli a mano.",
     signs: {
       title: 'Quando serve un gestionale su misura',
       items: [
@@ -56,7 +56,7 @@ export const SERVIZI = [
       range: [3500, 20000],
       boxes: [
         ['Sviluppo', '3.500 € – 20.000 €', "IVA esclusa. Preventivo scritto gratuito dopo l'analisi."],
-        ['Tempi', 'circa 2 mesi', 'per la prima versione in uso. I progetti più ampi si rilasciano a fasi, partendo dalle funzioni che fanno risparmiare più tempo.'],
+        ['Tempi', 'nel preventivo', "definiti per iscritto dopo l'analisi. I progetti più ampi si rilasciano a fasi, partendo dalle funzioni che fanno risparmiare più tempo."],
         ['Assistenza', '50 € – 250 €', 'al mese, IVA esclusa. Aggiornamenti, supporto e nuove funzioni quando servono.'],
       ],
       factors: [
@@ -71,7 +71,7 @@ export const SERVIZI = [
     related: ['agenti-ai-automazioni', 'sviluppo-app', 'sviluppo-ecommerce'],
     faq: [
       ['Quanto costa un gestionale su misura?', "Da 3.500 a 20.000 € IVA esclusa, a seconda delle funzioni, del numero di utenti, dei collegamenti con altri sistemi e dei dati da importare. Dopo l'analisi gratuita ricevi un preventivo scritto, anche questo gratuito."],
-      ['Quanto tempo serve per sviluppare un gestionale?', 'Circa 2 mesi per la prima versione in uso. Nei progetti più ampi si parte dalle funzioni che fanno risparmiare più tempo e si aggiunge il resto a fasi.'],
+      ['Quanto tempo serve per sviluppare un gestionale?', "Dipende dalle funzioni: i tempi li scriviamo nel preventivo dopo l'analisi gratuita. Nei progetti più ampi si parte dalle funzioni che fanno risparmiare più tempo e si aggiunge il resto a fasi."],
       ['Meglio un gestionale su misura o uno pronto?', "Se i processi sono standard, un gestionale pronto costa meno e va benissimo. Il su misura conviene quando il tuo modo di lavorare è particolare, quando servono collegamenti tra più sistemi o quando si lavora con molti Excel paralleli. Nell'analisi gratuita ti diciamo quale strada conviene."],
       ['Si possono importare i dati da Excel o dal vecchio gestionale?', "Sì. Importiamo clienti, articoli, listini e storico da Excel, CSV o dal vecchio gestionale, e controlliamo i dati insieme a te prima dell'avvio."],
       ['Il gestionale si collega ai programmi che usiamo già?', 'Sì. Lo colleghiamo al gestionale che hai già, al CRM, a WooCommerce, PrestaShop, Amazon e altri marketplace: ogni sistema continua a fare il suo lavoro e ordini, giacenze e prezzi restano allineati senza copiarli a mano.'],
@@ -88,7 +88,7 @@ export const SERVIZI = [
     description: 'Sviluppo e-commerce su misura con WooCommerce e PrestaShop: negozi nuovi, plugin e moduli, B2B, collegamento con Amazon e gestionale. Da 3.000 €.',
     h1: ['Sviluppo e-commerce su misura,', 'collegato a tutto il resto.'],
     lead: "Lo sviluppo di un e-commerce su misura parte dal tuo modo di vendere: catalogo, prezzi, spedizioni, clienti B2B, marketplace. Invece di accumulare plugin e moduli che si pestano i piedi, scriviamo il codice che serve e colleghiamo il negozio al gestionale, ad Amazon e agli altri programmi che usi.",
-    lead2: 'Lavoriamo con WooCommerce e PrestaShop: creiamo e-commerce nuovi, sistemiamo quelli che esistono già e sviluppiamo plugin e moduli su misura, per PMI di tutta Italia. Un e-commerce completo è online in circa 2 mesi.',
+    lead2: 'Lavoriamo con WooCommerce e PrestaShop: creiamo e-commerce nuovi, sistemiamo quelli che esistono già e sviluppiamo plugin e moduli su misura, per PMI di tutta Italia.',
     signs: {
       title: 'Quando ti serve uno sviluppatore e-commerce',
       items: [
@@ -134,9 +134,9 @@ export const SERVIZI = [
     price: {
       range: [3000, 9000],
       boxes: [
-        ['E-commerce', '3.000 € – 9.000 €', "IVA esclusa, su WooCommerce o PrestaShop. Dal negozio essenziale all'e-commerce completo con funzioni su misura, in circa 2 mesi."],
-        ['Moduli PrestaShop', '150 € – 1.000 €', 'IVA esclusa. Un modulo su misura per una funzione specifica, in circa 1 mese.'],
-        ['Integrazioni', '500 € – 2.000 €', 'IVA esclusa. Collegamento con il gestionale o con Amazon, in circa 1 mese.'],
+        ['E-commerce', '3.000 € – 9.000 €', "IVA esclusa, su WooCommerce o PrestaShop. Dal negozio essenziale all'e-commerce completo con funzioni su misura."],
+        ['Moduli PrestaShop', '150 € – 1.000 €', 'IVA esclusa. Un modulo su misura per una funzione specifica.'],
+        ['Integrazioni', '500 € – 2.000 €', 'IVA esclusa. Collegamento con il gestionale o con Amazon.'],
         ['Assistenza', '50 € – 250 €', 'al mese, IVA esclusa. Aggiornamenti, supporto e interventi quando servono.'],
       ],
       factors: [
@@ -151,7 +151,7 @@ export const SERVIZI = [
     related: ['migrazione-ecommerce', 'gestione-amazon', 'gestionale-su-misura'],
     faq: [
       ['Quanto costa sviluppare un e-commerce?', "Da 3.000 a 9.000 € IVA esclusa, su WooCommerce o PrestaShop: da un negozio essenziale a un e-commerce completo con funzioni su misura e collegamenti ad altri sistemi. Dopo l'analisi gratuita ricevi un preventivo scritto, anche questo gratuito."],
-      ['Quanto tempo serve?', 'Circa 2 mesi per un e-commerce completo; un sito più semplice è pronto prima. Un collegamento con il gestionale o con Amazon richiede circa 1 mese.'],
+      ['Quanto tempo serve?', "Dipende da funzioni e collegamenti: i tempi li scriviamo nel preventivo dopo l'analisi gratuita. Un sito più semplice è pronto prima di un e-commerce completo."],
       ['Meglio WooCommerce o PrestaShop?', "Dipende dal catalogo e da come vendi. WooCommerce è più adatto se vuoi sito, contenuti e negozio insieme e molte personalizzazioni; PrestaShop se hai un catalogo molto ampio o più negozi da gestire. Lavoriamo con entrambe e nell'analisi gratuita ti diciamo quale conviene."],
       ['Potete lavorare su un e-commerce che esiste già?', 'Sì, su WooCommerce e PrestaShop: sistemiamo errori e lentezze, aggiorniamo in sicurezza, aggiungiamo funzioni e colleghiamo il negozio ad altri sistemi, senza rifare tutto da capo.'],
       ['Sviluppate plugin WooCommerce e moduli PrestaShop su misura?', 'Sì. Quando nessun plugin o modulo fa quello che serve, lo scriviamo noi. Un modulo PrestaShop su misura costa da 150 a 1.000 € IVA esclusa. Un esempio è WC Smart Search, la ricerca intelligente con lettura del codice a barre che abbiamo realizzato per un e-commerce food & beverage.'],
@@ -213,7 +213,7 @@ export const SERVIZI = [
       range: [150, 500],
       boxes: [
         ['Gestione mensile', '150 € – 500 €', 'al mese, IVA esclusa. Gestione delle campagne Amazon Ads inclusa; il budget pubblicitario lo paghi direttamente ad Amazon.'],
-        ['Collegamenti', '500 € – 2.000 €', 'IVA esclusa, una volta sola. Amazon collegato al tuo e-commerce o al gestionale, in circa 1 mese.'],
+        ['Collegamenti', '500 € – 2.000 €', 'IVA esclusa, una volta sola. Amazon collegato al tuo e-commerce o al gestionale.'],
         ['Analisi iniziale', 'gratuita', '30 minuti insieme a noi per guardare il tuo account e capire da dove partire.'],
       ],
       factors: [
@@ -250,7 +250,7 @@ export const SERVIZI = [
     description: 'Agenti AI e automazioni per PMI: chatbot per sito e WhatsApp, lettura di email e documenti, flussi n8n e Make. Da 1.500 € IVA esclusa. Analisi gratuita.',
     h1: ['Agenti AI e automazioni', 'che lavorano nei tuoi processi.'],
     lead: "Un agente AI per aziende è un software che usa l'intelligenza artificiale per svolgere un compito preciso al posto tuo: rispondere ai clienti, leggere email e documenti, estrarre i dati, preparare risposte. Lo colleghiamo ai programmi che usi già, così il lavoro ripetitivo si fa da solo e le persone si occupano del resto.",
-    lead2: 'Sviluppiamo chatbot per sito e WhatsApp, agenti che lavorano su email e documenti e automazioni dei processi aziendali con n8n, Make o codice su misura. Il primo agente è in uso in circa 2 mesi.',
+    lead2: 'Sviluppiamo chatbot per sito e WhatsApp, agenti che lavorano su email e documenti e automazioni dei processi aziendali con n8n, Make o codice su misura.',
     signs: {
       title: 'Quando un agente AI fa la differenza',
       items: [
@@ -297,7 +297,7 @@ export const SERVIZI = [
       range: [1500, 5000],
       boxes: [
         ['Sviluppo', '1.500 € – 5.000 €', "IVA esclusa. Un agente o un'automazione completa, collegata ai tuoi programmi."],
-        ['Tempi', 'circa 2 mesi', "dalla prima analisi all'agente in uso, con prove sui tuoi dati veri."],
+        ['Tempi', 'nel preventivo', "definiti per iscritto dopo l'analisi, con prove sui tuoi dati veri prima di partire."],
         ['Costi di utilizzo', 'a parte', 'Il consumo dei modelli AI e gli eventuali abbonamenti (ad esempio n8n) li paghi direttamente ai fornitori. Te li stimiamo nel preventivo.'],
       ],
       factors: [
@@ -312,7 +312,7 @@ export const SERVIZI = [
     related: ['formazione-ai-act', 'gestionale-su-misura', 'sviluppo-app'],
     faq: [
       ["Quanto costa un agente AI per un'azienda?", 'Da 1.500 a 5.000 € IVA esclusa per lo sviluppo, a seconda di quanti processi segue e di quanti programmi va collegato. A parte ci sono i costi di utilizzo dei modelli AI e degli eventuali abbonamenti, che paghi direttamente ai fornitori e che ti stimiamo nel preventivo.'],
-      ['Quanto tempo serve?', "Circa 2 mesi dalla prima analisi all'agente in uso, con prove sui tuoi dati veri prima di metterlo al lavoro."],
+      ['Quanto tempo serve?', "Dipende dal lavoro da automatizzare: i tempi li scriviamo nel preventivo dopo l'analisi gratuita. Prima di metterlo al lavoro, l'agente viene provato sui tuoi dati veri."],
       ["Che differenza c'è tra automazione e agente AI?", "Un'automazione segue regole fisse e sposta i dati da un programma all'altro. Un agente AI capisce testi scritti da persone, come email e documenti, e decide cosa fare. Spesso si usano insieme."],
       ['Usate n8n o Make?', 'Sì, quando bastano: costano poco e si gestiscono facilmente. Quando servono più controllo o funzioni particolari scriviamo codice su misura e lo colleghiamo via API ai tuoi programmi.'],
       ['I nostri dati sono al sicuro?', "Scegliamo con te i fornitori AI e le impostazioni, mandiamo ai modelli solo i dati che servono e mettiamo limiti e controlli, come nel Lab AI del nostro sito. Le azioni importanti possono richiedere l'approvazione di una persona."],
@@ -329,7 +329,7 @@ export const SERVIZI = [
     description: 'Migrazione e-commerce da Magento, Shopify o tra WooCommerce e PrestaShop: prodotti, clienti, ordini e redirect SEO. Da 1.000 € IVA esclusa.',
     h1: ['Migrazione e-commerce,', 'pianificata per non perdere dati e visite.'],
     lead: "Una migrazione e-commerce è il passaggio del negozio online da una piattaforma all'altra, ad esempio da Magento a WooCommerce o da PrestaShop a WooCommerce, portando con sé prodotti, clienti, ordini e indirizzi delle pagine. Fatta bene, i clienti quasi non se ne accorgono e Google continua a trovarti.",
-    lead2: "Migriamo verso WooCommerce e PrestaShop da Magento, Shopify e dall'una all'altra, e aggiorniamo le vecchie versioni di PrestaShop. Una migrazione completa richiede circa 2 mesi.",
+    lead2: "Migriamo verso WooCommerce e PrestaShop da Magento, Shopify e dall'una all'altra, e aggiorniamo le vecchie versioni di PrestaShop.",
     signs: {
       title: 'Quando conviene migrare',
       items: [
@@ -372,7 +372,7 @@ export const SERVIZI = [
       range: [1000, 3500],
       boxes: [
         ['Migrazione', '1.000 € – 3.500 €', 'IVA esclusa. Prodotti, clienti, ordini e redirect verso la nuova piattaforma.'],
-        ['Tempi', 'circa 2 mesi', 'per una migrazione completa, provata prima del passaggio.'],
+        ['Tempi', 'nel preventivo', "definiti per iscritto dopo l'analisi; la migrazione si prova prima del passaggio."],
         ['Assistenza', '50 € – 250 €', 'al mese, IVA esclusa, dopo il passaggio. Aggiornamenti, supporto e interventi quando servono.'],
       ],
       factors: [
@@ -393,7 +393,7 @@ export const SERVIZI = [
     related: ['sviluppo-ecommerce', 'gestione-amazon'],
     faq: [
       ['Quanto costa migrare un e-commerce?', "Da 1.000 a 3.500 € IVA esclusa, a seconda di quanti prodotti, clienti e ordini portare, delle funzioni da ricreare e dei collegamenti con altri sistemi. Dopo l'analisi gratuita ricevi un preventivo scritto, anche questo gratuito."],
-      ['Quanto tempo serve?', 'Circa 2 mesi per una migrazione completa. Il nuovo negozio si prepara a parte e va online solo quando è pronto e provato.'],
+      ['Quanto tempo serve?', "Dipende da quanti prodotti, ordini e contenuti ci sono: i tempi li scriviamo nel preventivo dopo l'analisi gratuita. Il nuovo negozio si prepara a parte e va online solo quando è pronto e provato."],
       ['Si perdono le posizioni su Google?', "Il rischio c'è se la migrazione è fatta male. Per questo ogni vecchio indirizzo porta alla nuova pagina con un redirect 301, conserviamo titoli e descrizioni e controlliamo Search Console dopo il passaggio."],
       ['Da quali piattaforme migrate?', 'Da Magento, Shopify, PrestaShop e WooCommerce verso WooCommerce o PrestaShop. Aggiorniamo anche le vecchie versioni di PrestaShop. Se la tua piattaforma non è in elenco, chiedici.'],
       ['I clienti dovranno registrarsi di nuovo?', 'No, gli account si portano nel nuovo negozio. Per sicurezza a volte le password non si possono trasferire: in quel caso i clienti ricevono un link per reimpostarla.'],
@@ -407,10 +407,10 @@ export const SERVIZI = [
     name: 'Sviluppo app su misura',
     summary: "Web app e PWA, il nostro punto di forza, e app iOS e Android native o ibride, collegate ai tuoi sistemi.",
     title: 'Sviluppo app su misura, web app e PWA · Arel Group',
-    description: 'Sviluppo app su misura per aziende: web app, PWA e app iOS e Android native o ibride. Da 2.000 € IVA esclusa, prima versione in circa 2 mesi.',
+    description: 'Sviluppo app su misura per aziende: web app, PWA e app iOS e Android native o ibride. Da 2.000 € IVA esclusa, analisi gratuita di 30 minuti.',
     h1: ['Sviluppo app su misura,', 'per il browser e per lo smartphone.'],
     lead: "Sviluppare un'app su misura vuol dire costruire uno strumento per il tuo lavoro o per i tuoi clienti, invece di adattarsi a un'app pensata per tutti. Può essere una web app che si usa dal browser, una PWA che si installa sul telefono senza passare dagli store, oppure un'app iOS e Android.",
-    lead2: 'Siamo forti sulle web app e sulle PWA: un solo prodotto che funziona su computer, tablet e smartphone, costa meno di due app separate e si aggiorna subito. Quando servono gli store sviluppiamo app iOS e Android, native o ibride. La prima versione è in uso in circa 2 mesi.',
+    lead2: 'Siamo forti sulle web app e sulle PWA: un solo prodotto che funziona su computer, tablet e smartphone, costa meno di due app separate e si aggiorna subito. Quando servono gli store sviluppiamo app iOS e Android, native o ibride.',
     signs: {
       title: "Quando serve un'app su misura",
       items: [
@@ -453,7 +453,7 @@ export const SERVIZI = [
       range: [2000, 10000],
       boxes: [
         ['Sviluppo', '2.000 € – 10.000 €', "IVA esclusa. Da una web app semplice a un'app iOS e Android completa."],
-        ['Tempi', 'circa 2 mesi', 'per la prima versione in uso. Le app più grandi si rilasciano a fasi.'],
+        ['Tempi', 'nel preventivo', "definiti per iscritto dopo l'analisi. Le app più grandi si rilasciano a fasi."],
         ['Assistenza', '50 € – 250 €', 'al mese, IVA esclusa. Aggiornamenti, supporto e nuove funzioni quando servono.'],
       ],
       factors: [
@@ -468,7 +468,7 @@ export const SERVIZI = [
     related: ['gestionale-su-misura', 'agenti-ai-automazioni'],
     faq: [
       ["Quanto costa sviluppare un'app su misura?", "Da 2.000 a 10.000 € IVA esclusa: da una web app semplice a un'app iOS e Android completa, collegata ai tuoi sistemi. Dopo l'analisi gratuita ricevi un preventivo scritto, anche questo gratuito."],
-      ['Quanto tempo serve?', 'Circa 2 mesi per la prima versione in uso. Nelle app più grandi si parte dalle funzioni più importanti e si aggiunge il resto a fasi.'],
+      ['Quanto tempo serve?', "Dipende dalle funzioni: i tempi li scriviamo nel preventivo dopo l'analisi gratuita. Nelle app più grandi si parte dalle funzioni più importanti e si aggiunge il resto a fasi."],
       ["Che differenza c'è tra web app, PWA e app nativa?", "Una web app si usa dal browser. Una PWA è una web app che si installa sul telefono come un'app, senza passare dagli store. Un'app nativa o ibrida si scarica da App Store e Google Play e sfrutta al massimo le funzioni del telefono."],
       ['Sviluppate app per iOS e Android?', 'Sì, native oppure ibride, cioè con un solo codice per entrambe le piattaforme: costa meno e si mantiene più facilmente.'],
       ['Ci sono costi oltre allo sviluppo?', "Se l'app va sugli store servono gli account sviluppatore di Apple e Google, intestati alla tua azienda. Poi ci sono i costi del server su cui gira l'app e, se vuoi, l'assistenza mensile da 50 a 250 € IVA esclusa."],
