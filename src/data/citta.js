@@ -1,5 +1,5 @@
 // Pagine città: hub /software-house/ e una pagina per città /software-house/<slug>/ (solo italiano).
-// Regole (brief "pagine città", 9/12/2026): lavoriamo TUTTO da remoto, sede reale solo a Perugia.
+// Regole (brief "pagine città", 9/12/2026): lavoriamo da remoto e, se serve, anche in sede dal cliente; sede reale solo a Perugia.
 // Ogni pagina ha testi davvero diversi (settori della zona, FAQ, servizi): niente pagine fotocopia,
 // niente indirizzi in città, niente clienti, numeri o tempi di consegna inventati; prezzi solo "da…" (presi da servizi.js).
 // JSON-LD: Service con areaServed City + provider con l'indirizzo vero di Perugia; mai LocalBusiness in città.
@@ -60,15 +60,15 @@ export const CITIES = [
     region: 'Lazio',
     updated: '2026-12-09',
     title: 'Software house Roma: gestionali, app e AI da remoto · Arel Group',
-    description: 'Gestionali su misura, app, e-commerce e agenti AI per aziende di Roma e del Lazio, tutto da remoto. Prezzi da 1.500 € e analisi gratuita di 30 minuti.',
+    description: 'Gestionali su misura, app, e-commerce e agenti AI per aziende di Roma e del Lazio, da remoto o in sede. Prezzi da 1.500 € e analisi gratuita di 30 minuti.',
     card: 'Studi professionali, commercio, turismo, aerospazio e audiovisivo: software su misura e AI, da remoto.',
     eyebrow: 'Roma e Lazio',
     h1: ['Software house a Roma:', 'software su misura e AI, da remoto.'],
     lead: 'Sviluppiamo gestionali, app, e-commerce e agenti AI per aziende di Roma e del Lazio.',
-    lead2: 'Lavoriamo tutto da remoto: analisi, sviluppo, consegna e assistenza in videochiamata. La sede è a Perugia, ma per te non cambia nulla.',
+    lead2: 'Lavoriamo da remoto: analisi, sviluppo, consegna e assistenza in videochiamata. Se serve, veniamo anche in sede da te.',
     brief: {
       what: 'Gestionali su misura, app e web app, e-commerce e agenti AI per aziende di Roma e del Lazio',
-      where: 'Da remoto con aziende di Roma e del Lazio; sede a Perugia',
+      where: 'Da remoto o in sede con aziende di Roma e del Lazio',
     },
     briefPrices: ['agenti-ai-automazioni', 'sviluppo-app', 'gestionale-su-misura'],
     sectors: {
@@ -83,7 +83,7 @@ export const CITIES = [
         ['Fornitori della Pubblica Amministrazione', 'Gare, documenti e rendicontazioni da preparare ogni volta. Automazioni che compilano i documenti ricorrenti e controllano le scadenze.', ['agenti-ai-automazioni']],
       ],
     },
-    remoteIntro: 'Non serve venire a Perugia e non serve che veniamo noi: ogni fase si fa in videochiamata, con il lavoro sempre visibile.',
+    remoteIntro: 'Non serve venire a Perugia: ogni fase si può fare in videochiamata, con il lavoro sempre visibile. Se preferisci vederci di persona, veniamo noi.',
     servicesTitle: 'Cosa sviluppiamo per le aziende di Roma',
     services: [
       ['gestionale-su-misura', 'Il gestionale costruito su come lavora la tua azienda, collegato ai programmi che usi già.'],
@@ -100,7 +100,7 @@ export const CITIES = [
     },
     faq: [
       ['Siete a Perugia: per un’azienda di Roma è un problema?', 'No. Lavoriamo da remoto con tutti i clienti, anche con quelli di Perugia: analisi, avanzamento, consegna e assistenza si fanno in videochiamata e con demo online. Per te conta che il software funzioni e che ci trovi quando serve, non dove siamo.'],
-      ['Venite in azienda a Roma?', 'Di solito non serve. Se vuoi qualcuno dentro il team c’è lo Sviluppatore in azienda: solo da remoto, ibrido o in sede a Roma, su richiesta. Condizioni e trasferte le scriviamo nel preventivo.'],
+      ['Venite in azienda a Roma?', 'Sì, se serve: per l’analisi, la consegna o la formazione del team. Se invece vuoi uno sviluppatore dentro il team c’è lo Sviluppatore in azienda (da remoto, ibrido o in sede). Trasferte e condizioni le scriviamo nel preventivo.'],
       ['Come seguiamo il progetto se non ci vediamo?', 'A ogni passo ti mostriamo una demo online da provare con i tuoi dati, e ci sentiamo in videochiamata, per email o su WhatsApp. Sai sempre a che punto siamo e cosa viene dopo.'],
       ['Vi collegate al gestionale e ai programmi che usiamo già?', 'Sì, ed è spesso il lavoro più utile: colleghiamo il software nuovo a gestionali, e-commerce, CRM o fogli Excel che usate già, così i dati non si copiano più a mano.'],
       ['Il corso AI Act si può fare in presenza a Roma?', 'No: per le aziende di Roma il corso è online, in diretta, con le stesse ore e lo stesso attestato. In presenza lo facciamo solo in Umbria.'],

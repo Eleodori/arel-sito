@@ -1,5 +1,8 @@
 # DECISIONS
 
+## 2026-12-09 · Roma: da remoto o in sede
+- Luca: con le aziende delle città si lavora da remoto ma, se serve, andiamo anche in sede (analisi, consegna, formazione del team), con trasferte e condizioni nel preventivo. Pagina Roma: "Dove" = "Da remoto o in sede con aziende di Roma e del Lazio"; sottotitolo, introduzione di "Come lavoriamo", FAQ "Venite in azienda a Roma?" e meta description allineati. Il corso AI Act fuori dall'Umbria resta solo online.
+
 ## 2026-12-09 · Pagine città: hub /software-house/ e pilota Roma
 - Obiettivo: comparire in tutta Italia, non solo a Perugia (brief nel progetto AREL: `sito/brief-pagine-citta.md`). Hub `/software-house/` ("Lavoriamo da remoto con aziende in tutta Italia e in Europa") + pagine città `/software-house/<città>/`, fuori da `/servizi/` (lì ogni slug è un servizio). Solo in italiano: niente hreflang né alternative nella sitemap.
 - Pilota: Roma. Poi Milano, Torino, Bologna, Firenze, quindi Triveneto e Lugano/Ticino (prima decidere IVA e valuta per la Svizzera), dopo aver visto i volumi su Keyword Planner.
