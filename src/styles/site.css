@@ -498,5 +498,5 @@ footer{border-top:1px solid var(--line);padding-block:56px calc(40px + env(safe-
 @media (max-width:520px){.svc-brief div{grid-template-columns:1fr;gap:4px}}
 
 /* badge di verifica TechBehemoths nel footer della home (altezza fissa: niente spostamenti al caricamento) */
-.tb-badge{display:inline-flex;align-items:center;height:44px}
-.tb-badge img{height:44px;width:auto}
+.tb-badge{display:inline-flex;align-items:center;justify-self:start;height:48px;padding:4px 12px;border-radius:10px;background:#F1F4F9}
+.tb-badge img{height:40px;width:auto}
