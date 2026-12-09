@@ -137,12 +137,8 @@ export const SERVICES_FR = [
         "Oui. Nous le connectons à votre logiciel de gestion actuel, à votre CRM, à WooCommerce, PrestaShop, Amazon et aux autres marketplaces : chaque système continue de faire son travail et commandes, stocks et prix restent alignés sans ressaisie."
       ],
       [
-        "Que se passe-t-il après la livraison ?",
-        "Avec l’assistance mensuelle, de 50 à 250 € par mois, nous gérons les mises à jour, les problèmes et les demandes, et le logiciel peut évoluer avec de nouvelles fonctions quand vous en avez besoin."
-      ],
-      [
         "Travaillez-vous uniquement à Pérouse ?",
-        "Non. Nous travaillons à distance avec des entreprises de toute l’Italie, en italien, en anglais ou en français."
+        "Non. Nous travaillons à distance avec des entreprises dans toute l’Italie et en Europe, en italien, en anglais ou en français."
       ]
     ]
   },
@@ -159,7 +155,7 @@ export const SERVICES_FR = [
       "connecté à tout le reste."
     ],
     "lead": "Le développement e-commerce sur mesure part de votre façon de vendre : catalogue, prix, livraisons, clients B2B, marketplaces. Au lieu d’accumuler des plugins et des modules qui se gênent, nous écrivons le code nécessaire et connectons votre boutique à votre logiciel de gestion, à Amazon et aux autres outils que vous utilisez.",
-    "lead2": "Nous travaillons avec WooCommerce et PrestaShop : nous créons de nouvelles boutiques en ligne, remettons d’aplomb celles qui existent et développons des plugins et modules sur mesure, pour des PME de toute l’Italie.",
+    "lead2": "Nous travaillons avec WooCommerce et PrestaShop : nous créons de nouvelles boutiques en ligne, remettons d’aplomb celles qui existent et développons des plugins et modules sur mesure, pour des PME en Italie et en Europe.",
     "signs": {
       "title": "Quand faire appel à un développeur e-commerce",
       "items": [
@@ -296,12 +292,8 @@ export const SERVICES_FR = [
         "Oui. Nous connectons WooCommerce et PrestaShop à Amazon et aux autres marketplaces pour que produits, prix et stocks restent alignés sur tous les canaux."
       ],
       [
-        "Proposez-vous une assistance continue ?",
-        "Oui, pour WooCommerce et PrestaShop, avec un forfait de 50 à 250 € par mois HT : mises à jour, support et interventions quand il le faut."
-      ],
-      [
         "Travaillez-vous uniquement à Pérouse ?",
-        "Non. Nous travaillons à distance avec des entreprises de toute l’Italie, en italien, en anglais ou en français."
+        "Non. Nous travaillons à distance avec des entreprises dans toute l’Italie et en Europe, en italien, en anglais ou en français."
       ]
     ]
   },
@@ -461,7 +453,7 @@ export const SERVICES_FR = [
       ],
       [
         "Travaillez-vous uniquement à Pérouse ?",
-        "Non. Nous travaillons à distance avec des entreprises de toute l’Italie, en italien, en anglais ou en français."
+        "Non. Nous travaillons à distance avec des entreprises dans toute l’Italie et en Europe, en italien, en anglais ou en français."
       ]
     ]
   },
@@ -611,7 +603,7 @@ export const SERVICES_FR = [
       ],
       [
         "Travaillez-vous uniquement à Pérouse ?",
-        "Non. Nous travaillons à distance avec des entreprises de toute l’Italie, en italien, en anglais ou en français."
+        "Non. Nous travaillons à distance avec des entreprises dans toute l’Italie et en Europe, en italien, en anglais ou en français."
       ]
     ]
   },
@@ -774,7 +766,7 @@ export const SERVICES_FR = [
       ],
       [
         "Travaillez-vous uniquement à Pérouse ?",
-        "Non. Nous travaillons à distance avec des entreprises de toute l’Italie, en italien, en anglais ou en français."
+        "Non. Nous travaillons à distance avec des entreprises dans toute l’Italie et en Europe, en italien, en anglais ou en français."
       ]
     ]
   },
@@ -919,7 +911,7 @@ export const SERVICES_FR = [
       ],
       [
         "Travaillez-vous uniquement à Pérouse ?",
-        "Non. Nous travaillons à distance avec des entreprises de toute l’Italie, en italien, en anglais ou en français."
+        "Non. Nous travaillons à distance avec des entreprises dans toute l’Italie et en Europe, en italien, en anglais ou en français."
       ]
     ]
   }

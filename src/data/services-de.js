@@ -139,12 +139,8 @@ export const SERVICES_DE = [
         "Ja. Wir verbinden sie mit Ihrem bestehenden ERP, Ihrem CRM, WooCommerce, PrestaShop, Amazon und weiteren Marktplätzen: Jedes System behält seine Aufgabe, und Aufträge, Bestände und Preise bleiben abgestimmt, ohne sie von Hand zu übertragen."
       ],
       [
-        "Was passiert nach der Übergabe?",
-        "Mit der monatlichen Betreuung, von 50 bis 250 € pro Monat, kümmern wir uns um Updates, Probleme und Anfragen, und die Software kann bei Bedarf um neue Funktionen wachsen."
-      ],
-      [
         "Arbeiten Sie nur in Perugia?",
-        "Nein. Wir arbeiten remote mit Unternehmen in ganz Italien, auf Italienisch, Englisch oder Französisch. Auf Deutsch arbeiten wir leider nicht."
+        "Nein. Wir arbeiten remote mit Unternehmen in ganz Italien und Europa, auf Italienisch, Englisch oder Französisch. Auf Deutsch arbeiten wir leider nicht."
       ]
     ]
   },
@@ -161,7 +157,7 @@ export const SERVICES_DE = [
       "mit allem anderen verbunden."
     ],
     "lead": "E-Commerce-Entwicklung nach Maß beginnt bei der Art, wie Sie verkaufen: Katalog, Preise, Versand, B2B-Kunden, Marktplätze. Statt Plugins und Module anzuhäufen, die sich gegenseitig im Weg stehen, schreiben wir den Code, den Sie brauchen, und verbinden Ihren Shop mit Ihrem ERP, mit Amazon und den anderen Tools, die Sie nutzen.",
-    "lead2": "Wir arbeiten mit WooCommerce und PrestaShop: Wir bauen neue Onlineshops, bringen bestehende in Ordnung und entwickeln individuelle Plugins und Module für KMU in ganz Italien.",
+    "lead2": "Wir arbeiten mit WooCommerce und PrestaShop: Wir bauen neue Onlineshops, bringen bestehende in Ordnung und entwickeln individuelle Plugins und Module für KMU in Italien und Europa.",
     "signs": {
       "title": "Wann Sie einen E-Commerce-Entwickler brauchen",
       "items": [
@@ -298,12 +294,8 @@ export const SERVICES_DE = [
         "Ja. Wir verbinden WooCommerce und PrestaShop mit Amazon und weiteren Marktplätzen, damit Produkte, Preise und Bestände auf allen Kanälen übereinstimmen."
       ],
       [
-        "Bieten Sie laufende Betreuung an?",
-        "Ja, für WooCommerce und PrestaShop, mit einer monatlichen Pauschale von 50 bis 250 € zzgl. MwSt.: Updates, Support und Eingriffe bei Bedarf."
-      ],
-      [
         "Arbeiten Sie nur in Perugia?",
-        "Nein. Wir arbeiten remote mit Unternehmen in ganz Italien, auf Italienisch, Englisch oder Französisch. Auf Deutsch arbeiten wir leider nicht."
+        "Nein. Wir arbeiten remote mit Unternehmen in ganz Italien und Europa, auf Italienisch, Englisch oder Französisch. Auf Deutsch arbeiten wir leider nicht."
       ]
     ]
   },
@@ -463,7 +455,7 @@ export const SERVICES_DE = [
       ],
       [
         "Arbeiten Sie nur in Perugia?",
-        "Nein. Wir arbeiten remote mit Unternehmen in ganz Italien, auf Italienisch, Englisch oder Französisch. Auf Deutsch arbeiten wir leider nicht."
+        "Nein. Wir arbeiten remote mit Unternehmen in ganz Italien und Europa, auf Italienisch, Englisch oder Französisch. Auf Deutsch arbeiten wir leider nicht."
       ]
     ]
   },
@@ -613,7 +605,7 @@ export const SERVICES_DE = [
       ],
       [
         "Arbeiten Sie nur in Perugia?",
-        "Nein. Wir arbeiten remote mit Unternehmen in ganz Italien, auf Italienisch, Englisch oder Französisch. Auf Deutsch arbeiten wir leider nicht."
+        "Nein. Wir arbeiten remote mit Unternehmen in ganz Italien und Europa, auf Italienisch, Englisch oder Französisch. Auf Deutsch arbeiten wir leider nicht."
       ]
     ]
   },
@@ -776,7 +768,7 @@ export const SERVICES_DE = [
       ],
       [
         "Arbeiten Sie nur in Perugia?",
-        "Nein. Wir arbeiten remote mit Unternehmen in ganz Italien, auf Italienisch, Englisch oder Französisch. Auf Deutsch arbeiten wir leider nicht."
+        "Nein. Wir arbeiten remote mit Unternehmen in ganz Italien und Europa, auf Italienisch, Englisch oder Französisch. Auf Deutsch arbeiten wir leider nicht."
       ]
     ]
   },
@@ -921,7 +913,7 @@ export const SERVICES_DE = [
       ],
       [
         "Arbeiten Sie nur in Perugia?",
-        "Nein. Wir arbeiten remote mit Unternehmen in ganz Italien, auf Italienisch, Englisch oder Französisch. Auf Deutsch arbeiten wir leider nicht."
+        "Nein. Wir arbeiten remote mit Unternehmen in ganz Italien und Europa, auf Italienisch, Englisch oder Französisch. Auf Deutsch arbeiten wir leider nicht."
       ]
     ]
   }

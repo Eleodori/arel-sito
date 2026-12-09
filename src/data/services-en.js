@@ -138,12 +138,8 @@ export const SERVICES_EN = [
         "Yes. We connect it to your existing management system, your CRM, WooCommerce, PrestaShop, Amazon and other marketplaces: each system keeps doing its job and orders, stock and prices stay aligned without copying them by hand."
       ],
       [
-        "What happens after delivery?",
-        "With monthly support, from €50 to €250 per month, we handle updates, issues and requests, and the software can grow with new features when you need them."
-      ],
-      [
         "Do you only work in Perugia?",
-        "No. We work remotely with companies all over Italy, in Italian, English or French."
+        "No. We work remotely with companies across Italy and Europe, in Italian, English or French."
       ]
     ]
   },
@@ -160,7 +156,7 @@ export const SERVICES_EN = [
       "connected to everything else."
     ],
     "lead": "Custom e-commerce development starts from the way you sell: catalogue, prices, shipping, B2B customers, marketplaces. Instead of piling up plugins and modules that get in each other's way, we write the code you need and connect your shop to your management software, Amazon and the other tools you use.",
-    "lead2": "We work with WooCommerce and PrestaShop: we build new online shops, fix existing ones and develop custom plugins and modules for SMEs all over Italy.",
+    "lead2": "We work with WooCommerce and PrestaShop: we build new online shops, fix existing ones and develop custom plugins and modules for SMEs across Italy and Europe.",
     "signs": {
       "title": "When you need an e-commerce developer",
       "items": [
@@ -297,12 +293,8 @@ export const SERVICES_EN = [
         "Yes. We connect WooCommerce and PrestaShop to Amazon and other marketplaces so that products, prices and stock stay aligned across every channel."
       ],
       [
-        "Do you offer ongoing support?",
-        "Yes, for WooCommerce and PrestaShop, with a monthly fee from €50 to €250 excl. VAT: updates, support and fixes when needed."
-      ],
-      [
         "Do you only work in Perugia?",
-        "No. We work remotely with companies all over Italy, in Italian, English or French."
+        "No. We work remotely with companies across Italy and Europe, in Italian, English or French."
       ]
     ]
   },
@@ -462,7 +454,7 @@ export const SERVICES_EN = [
       ],
       [
         "Do you only work in Perugia?",
-        "No. We work remotely with companies all over Italy, in Italian, English or French."
+        "No. We work remotely with companies across Italy and Europe, in Italian, English or French."
       ]
     ]
   },
@@ -612,7 +604,7 @@ export const SERVICES_EN = [
       ],
       [
         "Do you only work in Perugia?",
-        "No. We work remotely with companies all over Italy, in Italian, English or French."
+        "No. We work remotely with companies across Italy and Europe, in Italian, English or French."
       ]
     ]
   },
@@ -775,7 +767,7 @@ export const SERVICES_EN = [
       ],
       [
         "Do you only work in Perugia?",
-        "No. We work remotely with companies all over Italy, in Italian, English or French."
+        "No. We work remotely with companies across Italy and Europe, in Italian, English or French."
       ]
     ]
   },
@@ -920,7 +912,7 @@ export const SERVICES_EN = [
       ],
       [
         "Do you only work in Perugia?",
-        "No. We work remotely with companies all over Italy, in Italian, English or French."
+        "No. We work remotely with companies across Italy and Europe, in Italian, English or French."
       ]
     ]
   }
