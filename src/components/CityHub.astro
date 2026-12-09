@@ -1,0 +1,136 @@
+---
+// Hub "Software house da remoto": /software-house/ (solo italiano). Elenca solo le città che hanno già una pagina.
+import Base from '../layouts/Base.astro';
+import Logo from './Logo.astro';
+import LangSwitch from './LangSwitch.astro';
+import { I18N, kernHtml, langPath } from '../i18n/index.js';
+import { UI, HUB, findSvc, priceFrom, dateLabel } from '../data/services.js';
+import { CITY_HUB, CITIES, cityPath, ORG_ADDRESS, REMOTE_STEPS, HUB_PAGE as P } from '../data/citta.js';
+import { SITE, LIVE, waLink, SAME_AS, LINKEDIN, AREA_SERVED } from '../lib/site.js';
+const lang = 'it';
+const T = I18N[lang];
+const U = UI[lang];
+const home = langPath(lang);
+const wa = waLink(T.wa_text);
+const url = new URL(CITY_HUB, SITE).href;
+const org = { '@type': 'Organization', '@id': SITE + '/#org', name: 'Arel Group', url: SITE + '/', address: ORG_ADDRESS, ...(SAME_AS.length ? { sameAs: SAME_AS } : {}) };
+const short = { 'agenti-ai-automazioni': 'Agenti AI', 'sviluppo-app': 'app', 'gestionale-su-misura': 'gestionali' };
+const priceText = Object.keys(short).map((id) => findSvc(lang, id)).filter(Boolean)
+  .map((s) => short[s.id] + ' ' + U.from + ' ' + priceFrom(lang, s.price.range[0]).replace(/ €/g, ' €')).join(', ') + ', ' + U.vatEx;
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'CollectionPage',
+      '@id': url,
+      url,
+      name: P.title,
+      description: P.description,
+      inLanguage: lang,
+      dateModified: P.updated,
+      about: { '@id': url + '#service' },
+      breadcrumb: { '@id': url + '#breadcrumb' },
+      mainEntity: {
+        '@type': 'ItemList',
+        itemListElement: CITIES.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: new URL(cityPath(c), SITE).href })),
+      },
+    },
+    {
+      '@type': 'Service',
+      '@id': url + '#service',
+      name: 'Sviluppo software su misura e AI da remoto',
+      serviceType: 'Sviluppo software su misura',
+      description: P.lead + ' ' + P.lead2,
+      url,
+      inLanguage: lang,
+      areaServed: AREA_SERVED.map((name) => ({ '@type': 'Country', name })),
+      availableChannel: { '@type': 'ServiceChannel', name: 'Videochiamata', availableLanguage: ['it', 'en', 'fr'] },
+      provider: org,
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': url + '#breadcrumb',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: U.home, item: new URL(home, SITE).href },
+        { '@type': 'ListItem', position: 2, name: P.name, item: url },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': url + '#faq',
+      inLanguage: lang,
+      mainEntity: P.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+    },
+  ],
+};
+---
+<Base lang={lang} path={CITY_HUB} title={P.title} description={P.description} jsonld={jsonld}>
+<div class="glow" aria-hidden="true"></div>
+<header class="nav"><div class="wrap nav-in"><a class="logo" href={home} aria-label="Arel Group, home"><Logo /></a><nav class="nav-links nav-keep1" aria-label={T.nav_aria}><a href={HUB[lang]}>{U.services}</a><a href={home + '#lab'}>{T.nav_lab}</a><a href={home + '#faq'}>{T.nav_faq}</a><a class="nav-new" href="/servizi/formazione-ai-act/">Formazione AI Act</a></nav><div class="nav-right"><LangSwitch lang={lang} hrefs={{}} /><a class="btn btn-primary btn-sm" href={home + '#contatti'}>{T.nav_cta}</a></div></div></header>
+<main class="svc">
+  <div class="wrap">
+    <nav class="crumbs" aria-label={U.crumbs}><a href={home}>{U.home}</a> <span aria-hidden="true">›</span> <span aria-current="page">{P.name}</span></nav>
+    <div class="svc-hero">
+      <p class="eyebrow">{P.eyebrow}</p>
+      <h1><span set:html={kernHtml(P.h1[0])}></span> <span class="accent" set:html={kernHtml(P.h1[1])}></span></h1>
+      <p class="svc-lead">{P.lead}</p>
+      <p class="svc-lead2">{P.lead2}</p>
+      <div class="svc-ctas">
+        <a class="btn btn-primary" href={home + '#contatti'}><span>{U.cta}</span><span class="arr">→</span></a>
+        <a class="btn btn-ghost" href={HUB[lang]}>{U.allServices}</a>
+      </div>
+      <dl class="svc-brief" aria-label={U.brief}>
+        <div><dt>{U.bWhat}</dt><dd>{P.brief.what}</dd></div>
+        <div><dt>{U.bPrice}</dt><dd>{priceText}</dd></div>
+        <div><dt>{U.bWhere}</dt><dd>{P.brief.where}</dd></div>
+      </dl>
+      <p class="svc-updated">{U.updated} <time datetime={P.updated}>{dateLabel(lang, P.updated)}</time></p>
+    </div>
+  </div>
+
+  <section class="svc-sec"><div class="wrap">
+    <h2 set:html={kernHtml(P.why.title)}></h2>
+    <div class="svc-cards">{P.why.items.map(([t, d]) => <div class="svc-card"><h3>{t}</h3><p>{d}</p></div>)}</div>
+  </div></section>
+
+  <section class="svc-sec"><div class="wrap">
+    <h2>{U.how}</h2>
+    <ol class="svc-steps">{REMOTE_STEPS.map(([t, d]) => <li><h3>{t}</h3><p>{d}</p></li>)}</ol>
+  </div></section>
+
+  <section class="svc-sec"><div class="wrap">
+    <h2 set:html={kernHtml(P.citiesTitle)}></h2>
+    <p class="svc-p">{P.citiesIntro}</p>
+    <div class="svc-cards hub-cards">{CITIES.map((c) => (
+      <a class="svc-card svc-link" href={cityPath(c)}>
+        <h3 class="hub-t">Software house a {c.name}</h3>
+        <p>{c.card}</p>
+        <span class="svc-go">Settori, servizi e domande <span aria-hidden="true">→</span></span>
+      </a>
+    ))}</div>
+    <h3 class="svc-h3">{P.elsewhere[0]}</h3>
+    <p class="svc-p">{P.elsewhere[1]}</p>
+  </div></section>
+
+  <section class="svc-sec" id="faq"><div class="wrap faq-grid">
+    <h2>{U.faq}</h2>
+    <div class="faq">{P.faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}</div>
+  </div></section>
+
+  <section class="svc-sec"><div class="wrap">
+    <div class="cta-box">
+      <h2 set:html={kernHtml(P.cta[0])}></h2>
+      <p class="svc-p">{P.cta[1]}</p>
+      <div class="svc-ctas">
+        <a class="btn btn-primary" href={home + '#contatti'}><span>{U.cta}</span><span class="arr">→</span></a>
+        <a class="btn btn-ghost" href={home + '#lab'}>{U.lab}</a>
+        <a class="btn btn-ghost" href={wa} target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.5A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 1 1-4.3 14.98l-.3-.18-3.1.9.92-3-.2-.32A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 3.9c-.2 0-.5.07-.75.35-.26.28-1 .97-1 2.37s1.03 2.75 1.17 2.94c.15.2 2 3.2 4.95 4.35 2.45.97 2.95.78 3.48.73.53-.05 1.7-.7 1.94-1.37.24-.68.24-1.26.17-1.38-.07-.12-.27-.2-.56-.34-.3-.15-1.7-.84-1.97-.93-.26-.1-.46-.15-.65.14-.2.3-.75.93-.92 1.12-.17.2-.34.22-.63.07-.3-.14-1.24-.46-2.36-1.46-.87-.78-1.46-1.74-1.63-2.03-.17-.3-.02-.45.13-.6.13-.13.3-.34.44-.5.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.14-.65-1.57-.9-2.15-.23-.56-.47-.48-.65-.49h-.55Z"/></svg><span>{T.wa_label}</span></a>
+      </div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap"><div class="foot-bottom">
+  <span>© 2026 AREL GROUP S.R.L.S. · {T.vat_label} 04043580549 · Via di Ponente 37, 06132 Perugia (PG) · <a href="mailto:info@arelgroup.it">info@arelgroup.it</a> · <a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a></span>
+  <span>{!LIVE && <><span>{T.foot_proto}</span> · </>}<a href={langPath(lang, 'privacy/')}>{T.privacy_link}</a> · <button type="button" class="linkbtn" data-ck-open>{T.ck_prefs}</button></span>
+</div></div></footer>
+</Base>

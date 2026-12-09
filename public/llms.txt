@@ -40,6 +40,13 @@ Elenco con prezzi di partenza: [Servizi](https://arelgroup.it/servizi/). Le stes
 - [Sviluppo app su misura](https://arelgroup.it/servizi/sviluppo-app/): web app e PWA (punto di forza), app iOS e Android native o ibride, app per il team e per i clienti, collegate a gestionale, e-commerce, CRM e AI. Prezzi: 2.000–10.000 € IVA esclusa.
 - [Formazione AI Act](https://arelgroup.it/servizi/formazione-ai-act/): corso pratico di alfabetizzazione sull'intelligenza artificiale per il personale (art. 4 AI Act, come modificato dal Regolamento UE 2026/1744) con riferimenti al D.Lgs. 179/2026. Online in diretta in tutta Italia, in presenza in Umbria (+25%). Mezza giornata 60 € e giornata intera 110 € a persona IVA esclusa, da 3 a 8 partecipanti, attestato di partecipazione.
 
+## Dove lavoriamo
+
+Arel lavora tutto da remoto (analisi, sviluppo, consegna e assistenza in videochiamata), anche con i clienti di Perugia. Unica sede: Via di Ponente 37, 06132 Perugia; nessuna sede in altre città. In sede dal cliente solo con lo sviluppatore in azienda (su richiesta: solo da remoto, ibrido o in sede, condizioni e trasferte nel preventivo) e per la formazione AI Act in presenza (solo in Umbria).
+
+- [Software house da remoto in tutta Italia](https://arelgroup.it/software-house/): come lavoriamo da remoto con aziende in Italia e in Europa, in italiano, inglese e francese.
+- [Software house a Roma](https://arelgroup.it/software-house/roma/): software su misura e AI per aziende di Roma e del Lazio, da remoto; settori (studi professionali, commercio, turismo, aerospazio, audiovisivo, fornitori della PA), servizi con prezzi di partenza e domande frequenti.
+
 ## Lavori
 
 - ARELpneumatici: portale B2B per la vendita di pneumatici ai rivenditori, con il catalogo del fornitore integrato.

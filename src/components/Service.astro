@@ -8,6 +8,7 @@ import LangSwitch from './LangSwitch.astro';
 import { I18N, kernHtml, langPath } from '../i18n/index.js';
 import { UI, HUB, svcPath, findSvc, svcAlternates, switchHrefs, priceFrom, UPDATED, dateLabel, svcFaq } from '../data/services.js';
 import { SITE, LIVE, waLink, SAME_AS, LINKEDIN, AREA_SERVED } from '../lib/site.js';
+import { CITY_HUB, CITIES, cityPath } from '../data/citta.js';
 interface Props { s: any; lang: string }
 const { s, lang } = Astro.props;
 const T = I18N[lang];
@@ -108,7 +109,7 @@ const jsonld = {
       <dl class="svc-brief" aria-label={U.brief}>
         <div><dt>{U.bWhat}</dt><dd>{s.summary}</dd></div>
         <div><dt>{U.bPrice}</dt><dd>{priceText}</dd></div>
-        <div><dt>{U.bWhere}</dt><dd>{U.bWhereText}</dd></div>
+        <div><dt>{U.bWhere}</dt><dd>{s.where || U.bWhereText}</dd></div>
       </dl>
       {updated && <p class="svc-updated">{U.updated} <time datetime={updated}>{dateLabel(lang, updated)}</time></p>}
     </div>
@@ -151,6 +152,10 @@ const jsonld = {
     <h2>{U.faq}</h2>
     <div class="faq">{faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}</div>
   </div></section>
+
+  {lang === 'it' && <section class="svc-sec"><div class="wrap">
+    <p class="svc-p city-more">Lavoriamo da remoto con aziende in tutta Italia e in Europa, anche di {CITIES.map((c, i) => <>{i > 0 && ', '}<a href={cityPath(c)}>{c.name}</a></>)}. <a href={CITY_HUB}>Dove lavoriamo <span aria-hidden="true">→</span></a></p>
+  </div></section>}
 
   {related.length > 0 && <section class="svc-sec"><div class="wrap">
     <h2>{U.related}</h2>
