@@ -11,7 +11,7 @@ const T = I18N[lang];
 const wa = waLink(T.wa_text);
 const K = (k) => kernHtml(T[k]);
 const sentences = (k) => T[k].split(/(?<=\.)\s+/);
-// pagine servizio (it, en, fr): link "prezzi e tempi" nei riquadri e nel footer; in tedesco restano le sezioni della home
+// pagine servizio (it, en, fr): link "prezzi e domande" nei riquadri e nel footer; in tedesco restano le sezioni della home
 const U = UI[lang];
 const svc = (id) => svcUrl(lang, id) || '#soluzioni';
 const more = (id) => (svcUrl(lang, id) ? { href: svcUrl(lang, id), label: findSvc(lang, id).name + U.sep + U.more } : null);

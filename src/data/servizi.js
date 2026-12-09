@@ -13,7 +13,7 @@ export const SERVIZI = [
     description: 'Software gestionale su misura per PMI: ordini, magazzino e clienti, collegato ai programmi che usi già. Da 3.500 €, analisi gratuita di 30 minuti.',
     h1: ['Gestionale su misura,', 'costruito sui tuoi processi.'],
     lead: "Un gestionale su misura è un software creato attorno a come lavora la tua azienda: ordini, magazzino, clienti, commesse, listini. Non sei tu ad adattarti a un programma pensato per tutti: è il programma ad adattarsi a te, e cresce insieme all'azienda.",
-    lead2: "Sviluppiamo gestionali web per PMI di tutta Italia: da zero, oppure accanto ai programmi che usi già. Li colleghiamo al gestionale che hai oggi, al CRM, all'e-commerce e ai file Excel, così ogni sistema continua a fare il suo lavoro e i dati passano dall'uno all'altro senza copiarli a mano.",
+    lead2: "Sviluppiamo gestionali web per PMI in Italia e in Europa: da zero, oppure accanto ai programmi che usi già. Li colleghiamo al gestionale che hai oggi, al CRM, all'e-commerce e ai file Excel, così ogni sistema continua a fare il suo lavoro e i dati passano dall'uno all'altro senza copiarli a mano.",
     signs: {
       title: 'Quando serve un gestionale su misura',
       items: [
@@ -75,8 +75,7 @@ export const SERVIZI = [
       ['Meglio un gestionale su misura o uno pronto?', "Se i processi sono standard, un gestionale pronto costa meno e va benissimo. Il su misura conviene quando il tuo modo di lavorare è particolare, quando servono collegamenti tra più sistemi o quando si lavora con molti Excel paralleli. Nell'analisi gratuita ti diciamo quale strada conviene."],
       ['Si possono importare i dati da Excel o dal vecchio gestionale?', "Sì. Importiamo clienti, articoli, listini e storico da Excel, CSV o dal vecchio gestionale, e controlliamo i dati insieme a te prima dell'avvio."],
       ['Il gestionale si collega ai programmi che usiamo già?', 'Sì. Lo colleghiamo al gestionale che hai già, al CRM, a WooCommerce, PrestaShop, Amazon e altri marketplace: ogni sistema continua a fare il suo lavoro e ordini, giacenze e prezzi restano allineati senza copiarli a mano.'],
-      ['Cosa succede dopo la consegna?', "Con l'assistenza mensile, da 50 a 250 € al mese, seguiamo aggiornamenti, problemi e richieste, e il gestionale può crescere con nuove funzioni quando servono."],
-      ['Lavorate solo a Perugia?', 'No. Lavoriamo da remoto con aziende di tutta Italia, in italiano, inglese o francese.'],
+      ['Lavorate solo a Perugia?', 'No. Lavoriamo da remoto con aziende in tutta Italia e in Europa, in italiano, inglese o francese.'],
     ],
   },
   {
@@ -88,7 +87,7 @@ export const SERVIZI = [
     description: 'Sviluppo e-commerce su misura con WooCommerce e PrestaShop: negozi nuovi, plugin e moduli, B2B, collegamento con Amazon e gestionale. Da 3.000 €.',
     h1: ['Sviluppo e-commerce su misura,', 'collegato a tutto il resto.'],
     lead: "Lo sviluppo di un e-commerce su misura parte dal tuo modo di vendere: catalogo, prezzi, spedizioni, clienti B2B, marketplace. Invece di accumulare plugin e moduli che si pestano i piedi, scriviamo il codice che serve e colleghiamo il negozio al gestionale, ad Amazon e agli altri programmi che usi.",
-    lead2: 'Lavoriamo con WooCommerce e PrestaShop: creiamo e-commerce nuovi, sistemiamo quelli che esistono già e sviluppiamo plugin e moduli su misura, per PMI di tutta Italia.',
+    lead2: 'Lavoriamo con WooCommerce e PrestaShop: creiamo e-commerce nuovi, sistemiamo quelli che esistono già e sviluppiamo plugin e moduli su misura, per PMI in Italia e in Europa.',
     signs: {
       title: 'Quando ti serve uno sviluppatore e-commerce',
       items: [
@@ -156,8 +155,7 @@ export const SERVIZI = [
       ['Potete lavorare su un e-commerce che esiste già?', 'Sì, su WooCommerce e PrestaShop: sistemiamo errori e lentezze, aggiorniamo in sicurezza, aggiungiamo funzioni e colleghiamo il negozio ad altri sistemi, senza rifare tutto da capo.'],
       ['Sviluppate plugin WooCommerce e moduli PrestaShop su misura?', 'Sì. Quando nessun plugin o modulo fa quello che serve, lo scriviamo noi. Un modulo PrestaShop su misura costa da 150 a 1.000 € IVA esclusa. Un esempio è WC Smart Search, la ricerca intelligente con lettura del codice a barre che abbiamo realizzato per un e-commerce food & beverage.'],
       ["Si può collegare l'e-commerce ad Amazon?", 'Sì. Colleghiamo WooCommerce e PrestaShop ad Amazon e agli altri marketplace perché prodotti, prezzi e giacenze restino allineati su tutti i canali.'],
-      ['Offrite assistenza continuativa?', 'Sì, per WooCommerce e PrestaShop, con un canone da 50 a 250 € al mese IVA esclusa: aggiornamenti, supporto e interventi quando servono.'],
-      ['Lavorate solo a Perugia?', 'No. Lavoriamo da remoto con aziende di tutta Italia, in italiano, inglese o francese.'],
+      ['Lavorate solo a Perugia?', 'No. Lavoriamo da remoto con aziende in tutta Italia e in Europa, in italiano, inglese o francese.'],
     ],
   },
   {
@@ -238,7 +236,7 @@ export const SERVIZI = [
       ['Cosa include la gestione Amazon?', 'Schede prodotto, campagne Amazon Ads, controllo di prezzi e giacenze, pratiche in Seller Central e un report mensile su vendite e pubblicità.'],
       ['Potete collegare Amazon al nostro e-commerce o al gestionale?', "Sì, è il nostro mestiere: colleghiamo Amazon a WooCommerce, PrestaShop e al gestionale perché prodotti, prezzi e giacenze restino allineati. Il collegamento costa da 500 a 2.000 € IVA esclusa, una volta sola."],
       ['Partite anche da zero?', "Sì. Se non vendi ancora su Amazon ti aiutiamo ad aprire e impostare l'account, a caricare i prodotti e a lanciare le prime campagne."],
-      ['Lavorate solo a Perugia?', 'No. Lavoriamo da remoto con aziende di tutta Italia, in italiano, inglese o francese.'],
+      ['Lavorate solo a Perugia?', 'No. Lavoriamo da remoto con aziende in tutta Italia e in Europa, in italiano, inglese o francese.'],
     ],
   },
   {
@@ -274,7 +272,7 @@ export const SERVIZI = [
     },
     example: {
       title: 'Un esempio: il Lab AI di questo sito',
-      text: "Il Lab AI nella nostra home è un agente AI vero: legge l'idea che scrivi, ti fa qualche domanda mirata e prepara una prima bozza del progetto, con funzioni, fasi e tempi di massima. Ha limiti di utilizzo e filtri contro gli abusi, come ogni agente che mettiamo in produzione. Puoi provarlo dal pulsante in fondo alla pagina.",
+      text: "Il Lab AI nella nostra home è un agente AI vero: legge l'idea che scrivi, ti fa qualche domanda mirata e prepara una prima bozza del progetto, con funzioni, strumenti e fasi. Ha limiti di utilizzo e filtri contro gli abusi, come ogni agente che mettiamo in produzione. Puoi provarlo dal pulsante in fondo alla pagina.",
     },
     compare: {
       title: 'Automazione semplice o agente AI?',
@@ -317,7 +315,7 @@ export const SERVIZI = [
       ['Usate n8n o Make?', 'Sì, quando bastano: costano poco e si gestiscono facilmente. Quando servono più controllo o funzioni particolari scriviamo codice su misura e lo colleghiamo via API ai tuoi programmi.'],
       ['I nostri dati sono al sicuro?', "Scegliamo con te i fornitori AI e le impostazioni, mandiamo ai modelli solo i dati che servono e mettiamo limiti e controlli, come nel Lab AI del nostro sito. Le azioni importanti possono richiedere l'approvazione di una persona."],
       ['Quali costi ci sono dopo il lancio?', "Il consumo dei modelli AI e gli eventuali abbonamenti, pagati direttamente ai fornitori, e, se vuoi, l'assistenza mensile da 50 a 250 € IVA esclusa."],
-      ['Lavorate solo a Perugia?', 'No. Lavoriamo da remoto con aziende di tutta Italia, in italiano, inglese o francese.'],
+      ['Lavorate solo a Perugia?', 'No. Lavoriamo da remoto con aziende in tutta Italia e in Europa, in italiano, inglese o francese.'],
     ],
   },
   {
@@ -398,7 +396,7 @@ export const SERVIZI = [
       ['Da quali piattaforme migrate?', 'Da Magento, Shopify, PrestaShop e WooCommerce verso WooCommerce o PrestaShop. Aggiorniamo anche le vecchie versioni di PrestaShop. Se la tua piattaforma non è in elenco, chiedici.'],
       ['I clienti dovranno registrarsi di nuovo?', 'No, gli account si portano nel nuovo negozio. Per sicurezza a volte le password non si possono trasferire: in quel caso i clienti ricevono un link per reimpostarla.'],
       ['Il negozio resta fermo durante la migrazione?', 'No. Il vecchio negozio continua a vendere mentre prepariamo il nuovo; al momento del passaggio portiamo gli ultimi ordini e il fermo si riduce al minimo.'],
-      ['Lavorate solo a Perugia?', 'No. Lavoriamo da remoto con aziende di tutta Italia, in italiano, inglese o francese.'],
+      ['Lavorate solo a Perugia?', 'No. Lavoriamo da remoto con aziende in tutta Italia e in Europa, in italiano, inglese o francese.'],
     ],
   },
   {
@@ -473,7 +471,7 @@ export const SERVIZI = [
       ['Sviluppate app per iOS e Android?', 'Sì, native oppure ibride, cioè con un solo codice per entrambe le piattaforme: costa meno e si mantiene più facilmente.'],
       ['Ci sono costi oltre allo sviluppo?', "Se l'app va sugli store servono gli account sviluppatore di Apple e Google, intestati alla tua azienda. Poi ci sono i costi del server su cui gira l'app e, se vuoi, l'assistenza mensile da 50 a 250 € IVA esclusa."],
       ["L'app si collega al nostro gestionale?", "Sì. Colleghiamo l'app al gestionale, all'e-commerce, al CRM e agli strumenti AI, così i dati arrivano dove servono senza copiarli a mano."],
-      ['Lavorate solo a Perugia?', 'No. Lavoriamo da remoto con aziende di tutta Italia, in italiano, inglese o francese.'],
+      ['Lavorate solo a Perugia?', 'No. Lavoriamo da remoto con aziende in tutta Italia e in Europa, in italiano, inglese o francese.'],
     ],
   },
   {
