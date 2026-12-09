@@ -42,10 +42,12 @@ Elenco con prezzi di partenza: [Servizi](https://arelgroup.it/servizi/). Le stes
 
 ## Dove lavoriamo
 
-Arel lavora tutto da remoto (analisi, sviluppo, consegna e assistenza in videochiamata), anche con i clienti di Perugia. Unica sede: Via di Ponente 37, 06132 Perugia; nessuna sede in altre città. In sede dal cliente solo con lo sviluppatore in azienda (su richiesta: solo da remoto, ibrido o in sede, condizioni e trasferte nel preventivo) e per la formazione AI Act in presenza (solo in Umbria).
+Arel lavora da remoto (analisi, sviluppo, consegna e assistenza in videochiamata), anche con i clienti di Perugia, e se serve va in sede dal cliente (analisi, consegna, formazione del team; trasferte nel preventivo). Unica sede: Via di Ponente 37, 06132 Perugia; nessuna sede in altre città. Sviluppatore in azienda su richiesta: solo da remoto, ibrido o in sede. Formazione AI Act in presenza solo in Umbria, altrove online.
 
 - [Software house da remoto in tutta Italia](https://arelgroup.it/software-house/): come lavoriamo da remoto con aziende in Italia e in Europa, in italiano, inglese e francese.
-- [Software house a Roma](https://arelgroup.it/software-house/roma/): software su misura e AI per aziende di Roma e del Lazio, da remoto; settori (studi professionali, commercio, turismo, aerospazio, audiovisivo, fornitori della PA), servizi con prezzi di partenza e domande frequenti.
+- [Software house a Roma](https://arelgroup.it/software-house/roma/): software su misura e AI per aziende di Roma e del Lazio, da remoto o in sede; settori (studi professionali, commercio, turismo, aerospazio, audiovisivo, fornitori della PA), servizi con prezzi di partenza e domande frequenti.
+- [Software house a Milano](https://arelgroup.it/software-house/milano/): gestionali, e-commerce e AI per aziende di Milano e della Lombardia, da remoto o in sede; settori (moda, design e retail, consulenza e servizi alle imprese, finanza, fiere, startup, brand su Amazon), servizi con prezzi di partenza e domande frequenti.
+- [Software house a Torino](https://arelgroup.it/software-house/torino/): software su misura per aziende di Torino e del Piemonte, da remoto o in sede; settori (automotive, aerospazio, macchinari e manifattura, servizi alle imprese, alimentare e vino), collegamento con ERP esistenti, prezzi di partenza e domande frequenti.
 
 ## Lavori
 

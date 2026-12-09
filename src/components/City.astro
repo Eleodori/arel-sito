@@ -24,8 +24,9 @@ const unit = (s) => (s.perMonth ? ' ' + U.month : s.perPerson ? ' ' + U.person :
 const fromText = (s) => U.from + ' ' + priceFrom(lang, s.price.range[0]).replace(/ €/g, ' €') + unit(s);
 const services = c.services.map(([id, text]) => ({ s: findSvc(lang, id), text })).filter((x) => x.s);
 // "In breve": prezzi di partenza presi dalle pagine servizio (mai scritti a mano)
-const short = { 'agenti-ai-automazioni': 'Agenti AI', 'sviluppo-app': 'app', 'gestionale-su-misura': 'gestionali', 'sviluppo-ecommerce': 'e-commerce' };
-const briefPriceText = c.briefPrices.map((id) => findSvc(lang, id)).filter(Boolean).map((s) => (short[s.id] || s.name) + ' ' + fromText(s)).join(', ') + ', ' + U.vatEx;
+const short = { 'agenti-ai-automazioni': 'agenti AI', 'sviluppo-app': 'app', 'gestionale-su-misura': 'gestionali', 'sviluppo-ecommerce': 'e-commerce' };
+const briefJoined = c.briefPrices.map((id) => findSvc(lang, id)).filter(Boolean).map((s) => (short[s.id] || s.name) + ' ' + fromText(s)).join(', ') + ', ' + U.vatEx;
+const briefPriceText = briefJoined.charAt(0).toUpperCase() + briefJoined.slice(1);
 const city = { '@type': 'City', name: c.name, containedInPlace: { '@type': 'AdministrativeArea', name: c.region, containedInPlace: { '@type': 'Country', name: 'Italy' } } };
 const jsonld = {
   '@context': 'https://schema.org',
