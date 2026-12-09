@@ -1,5 +1,9 @@
 # DECISIONS
 
+## 2026-12-09 · Pagine Milano e Torino
+- Keyword Planner (Italia, nov 2025-ott 2026): "software house" + Roma, Milano, Torino 100-1.000 ricerche al mese; Bologna, Firenze, Padova, Verona, Venezia, Treviso, Vicenza, Lugano, Ticino 10-100; Trieste nessun dato. "sviluppo app" e "sviluppo software" + città 10-100; "gestionale su misura" + città nessun dato. Quindi dopo Roma: Milano e Torino.
+- Stessa struttura di Roma, testi davvero diversi: settori verificati (Milano: moda e design, spostamento verso il terziario; Torino: automotive, export anche di aerospazio e macchinari, manifattura che acquista servizi avanzati), FAQ proprie (Milano: "perché una software house di Perugia?", inglese; Torino: ERP e macchinari, server propri), prezzi in breve diversi. Tutte "da remoto o in sede".
+
 ## 2026-12-09 · Roma: da remoto o in sede
 - Luca: con le aziende delle città si lavora da remoto ma, se serve, andiamo anche in sede (analisi, consegna, formazione del team), con trasferte e condizioni nel preventivo. Pagina Roma: "Dove" = "Da remoto o in sede con aziende di Roma e del Lazio"; sottotitolo, introduzione di "Come lavoriamo", FAQ "Venite in azienda a Roma?" e meta description allineati. Il corso AI Act fuori dall'Umbria resta solo online.
 
