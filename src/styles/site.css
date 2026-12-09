@@ -499,3 +499,7 @@ footer{border-top:1px solid var(--line);padding-block:56px calc(40px + env(safe-
 /* badge di verifica TechBehemoths nel footer della home (altezza fissa: niente spostamenti al caricamento) */
 .tb-badge{display:inline-flex;align-items:center;justify-self:start;height:48px;padding:4px 12px;border-radius:10px;background:#F1F4F9}
 .tb-badge img{height:40px;width:auto}
+/* Pagine città (/software-house/) */
+.city-links{margin-top:12px;font-size:15px!important}
+.city-links a,.city-more a{color:var(--accent2);text-decoration:underline;text-underline-offset:3px}
+.city-more{margin-top:28px}
