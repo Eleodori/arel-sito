@@ -7,13 +7,13 @@ export const SERVICES_FR = [
     "name": "Logiciel de gestion sur mesure",
     "summary": "Commandes, stock, clients et affaires dans un logiciel construit autour de vos processus et connecté à vos outils.",
     "title": "Logiciel de gestion sur mesure pour PME · Arel Group",
-    "description": "Logiciel de gestion sur mesure pour PME : commandes, stock et clients, connecté à vos outils. Dès 3 500 € HT, première version en 2 mois environ.",
+    "description": "Logiciel de gestion sur mesure pour PME : commandes, stock et clients, connecté à vos outils. Dès 3 500 € HT, analyse gratuite de 30 minutes.",
     "h1": [
       "Un logiciel de gestion sur mesure,",
       "construit autour de vos processus."
     ],
     "lead": "Un logiciel de gestion sur mesure est conçu autour de la façon dont votre entreprise travaille vraiment : commandes, stock, clients, affaires, tarifs. Ce n’est pas à vous de vous adapter à un programme pensé pour tout le monde : c’est le programme qui s’adapte à vous et qui grandit avec l’entreprise.",
-    "lead2": "Nous développons des logiciels de gestion web pour les PME : à partir de zéro, ou à côté des outils que vous utilisez déjà. Nous les connectons à votre logiciel de gestion actuel, à votre CRM, à votre e-commerce et à vos fichiers Excel : chaque système continue de faire son travail et les données passent de l’un à l’autre sans copier-coller. La première version est en service en 2 mois environ.",
+    "lead2": "Nous développons des logiciels de gestion web pour les PME : à partir de zéro, ou à côté des outils que vous utilisez déjà. Nous les connectons à votre logiciel de gestion actuel, à votre CRM, à votre e-commerce et à vos fichiers Excel : chaque système continue de faire son travail et les données passent de l’un à l’autre sans copier-coller.",
     "signs": {
       "title": "Quand un logiciel de gestion sur mesure devient utile",
       "items": [
@@ -89,8 +89,8 @@ export const SERVICES_FR = [
         ],
         [
           "Délais",
-          "2 mois environ",
-          "pour la première version en service. Les projets plus importants sont livrés par étapes, en commençant par les fonctions qui font gagner le plus de temps."
+          "dans le devis",
+          "fixés par écrit après l’analyse. Les projets plus importants sont livrés par étapes, en commençant par les fonctions qui font gagner le plus de temps."
         ],
         [
           "Assistance",
@@ -122,7 +122,7 @@ export const SERVICES_FR = [
       ],
       [
         "Combien de temps faut-il pour le développer ?",
-        "Environ 2 mois pour la première version en service. Pour les projets plus importants, on commence par les fonctions qui font gagner le plus de temps et on ajoute le reste par étapes."
+        "Cela dépend des fonctions : nous écrivons les délais dans le devis après l’analyse gratuite. Pour les projets plus importants, on commence par les fonctions qui font gagner le plus de temps et on ajoute le reste par étapes."
       ],
       [
         "Sur mesure ou logiciel standard : que choisir ?",
@@ -159,7 +159,7 @@ export const SERVICES_FR = [
       "connecté à tout le reste."
     ],
     "lead": "Le développement e-commerce sur mesure part de votre façon de vendre : catalogue, prix, livraisons, clients B2B, marketplaces. Au lieu d’accumuler des plugins et des modules qui se gênent, nous écrivons le code nécessaire et connectons votre boutique à votre logiciel de gestion, à Amazon et aux autres outils que vous utilisez.",
-    "lead2": "Nous travaillons avec WooCommerce et PrestaShop : nous créons de nouvelles boutiques en ligne, remettons d’aplomb celles qui existent et développons des plugins et modules sur mesure, pour des PME de toute l’Italie. Un e-commerce complet est en ligne en 2 mois environ.",
+    "lead2": "Nous travaillons avec WooCommerce et PrestaShop : nous créons de nouvelles boutiques en ligne, remettons d’aplomb celles qui existent et développons des plugins et modules sur mesure, pour des PME de toute l’Italie.",
     "signs": {
       "title": "Quand faire appel à un développeur e-commerce",
       "items": [
@@ -235,17 +235,17 @@ export const SERVICES_FR = [
         [
           "E-commerce",
           "3 000 € – 9 000 €",
-          "HT, sur WooCommerce ou PrestaShop. De la boutique essentielle à l’e-commerce complet avec des fonctions sur mesure, en 2 mois environ."
+          "HT, sur WooCommerce ou PrestaShop. De la boutique essentielle à l’e-commerce complet avec des fonctions sur mesure."
         ],
         [
           "Modules PrestaShop",
           "150 € – 1 000 €",
-          "HT. Un module sur mesure pour une fonction précise, en 1 mois environ."
+          "HT. Un module sur mesure pour une fonction précise."
         ],
         [
           "Intégrations",
           "500 € – 2 000 €",
-          "HT. Connexion avec le logiciel de gestion ou Amazon, en 1 mois environ."
+          "HT. Connexion avec le logiciel de gestion ou Amazon."
         ],
         [
           "Assistance",
@@ -277,7 +277,7 @@ export const SERVICES_FR = [
       ],
       [
         "Combien de temps faut-il ?",
-        "Environ 2 mois pour un e-commerce complet ; un site plus simple est prêt plus tôt. Une connexion avec le logiciel de gestion ou Amazon demande environ 1 mois."
+        "Cela dépend des fonctions et des connexions : nous écrivons les délais dans le devis après l’analyse gratuite. Un site plus simple est prêt plus tôt qu’un e-commerce complet."
       ],
       [
         "WooCommerce ou PrestaShop : que choisir ?",
@@ -396,7 +396,7 @@ export const SERVICES_FR = [
         [
           "Connexions",
           "500 € – 2 000 €",
-          "HT, une seule fois. Amazon connecté à votre boutique en ligne ou à votre logiciel de gestion, en 1 mois environ."
+          "HT, une seule fois. Amazon connecté à votre boutique en ligne ou à votre logiciel de gestion."
         ],
         [
           "Analyse initiale",
@@ -478,7 +478,7 @@ export const SERVICES_FR = [
       "qui travaillent dans vos processus."
     ],
     "lead": "Un agent IA pour entreprise est un logiciel qui utilise l’intelligence artificielle pour accomplir une tâche précise à votre place : répondre aux clients, lire e-mails et documents, extraire des données, préparer des réponses. Nous le connectons aux outils que vous utilisez déjà : le travail répétitif se fait tout seul et les personnes s’occupent du reste.",
-    "lead2": "Nous développons des chatbots pour site web et WhatsApp, des agents qui travaillent sur les e-mails et les documents, et des automatisations des processus métier avec n8n, Make ou du code sur mesure. Le premier agent est en service en 2 mois environ.",
+    "lead2": "Nous développons des chatbots pour site web et WhatsApp, des agents qui travaillent sur les e-mails et les documents, et des automatisations des processus métier avec n8n, Make ou du code sur mesure.",
     "signs": {
       "title": "Quand un agent IA fait la différence",
       "items": [
@@ -558,8 +558,8 @@ export const SERVICES_FR = [
         ],
         [
           "Délais",
-          "2 mois environ",
-          "de la première analyse à l’agent en service, testé sur vos données réelles."
+          "dans le devis",
+          "fixés par écrit après l’analyse, avec des tests sur vos données réelles avant le démarrage."
         ],
         [
           "Coûts d’utilisation",
@@ -591,7 +591,7 @@ export const SERVICES_FR = [
       ],
       [
         "Combien de temps faut-il ?",
-        "Environ 2 mois de la première analyse à l’agent en service, testé sur vos données réelles avant sa mise en production."
+        "Cela dépend du travail à automatiser : nous écrivons les délais dans le devis après l’analyse gratuite. Avant sa mise en production, l’agent est testé sur vos données réelles."
       ],
       [
         "Quelle différence entre automatisation et agent IA ?",
@@ -628,7 +628,7 @@ export const SERVICES_FR = [
       "planifiée pour ne perdre ni données ni visites."
     ],
     "lead": "Une migration e-commerce, c’est le passage de votre boutique en ligne d’une plateforme à une autre, par exemple de Magento à WooCommerce ou de PrestaShop à WooCommerce, en emportant produits, clients, commandes et adresses des pages. Bien faite, vos clients s’en aperçoivent à peine et Google continue de vous trouver.",
-    "lead2": "Nous migrons vers WooCommerce et PrestaShop depuis Magento, Shopify et de l’une à l’autre, et nous mettons à jour les anciennes versions de PrestaShop. Une migration complète prend 2 mois environ.",
+    "lead2": "Nous migrons vers WooCommerce et PrestaShop depuis Magento, Shopify et de l’une à l’autre, et nous mettons à jour les anciennes versions de PrestaShop.",
     "signs": {
       "title": "Quand migrer",
       "items": [
@@ -704,8 +704,8 @@ export const SERVICES_FR = [
         ],
         [
           "Délais",
-          "2 mois environ",
-          "pour une migration complète, testée avant le passage."
+          "dans le devis",
+          "fixés par écrit après l’analyse ; la migration est testée avant le passage."
         ],
         [
           "Assistance",
@@ -754,7 +754,7 @@ export const SERVICES_FR = [
       ],
       [
         "Combien de temps faut-il ?",
-        "Environ 2 mois pour une migration complète. La nouvelle boutique est préparée à part et ne passe en ligne que lorsqu’elle est prête et testée."
+        "Cela dépend du nombre de produits, de commandes et de contenus : nous écrivons les délais dans le devis après l’analyse gratuite. La nouvelle boutique est préparée à part et ne passe en ligne que lorsqu’elle est prête et testée."
       ],
       [
         "Va-t-on perdre nos positions sur Google ?",
@@ -785,13 +785,13 @@ export const SERVICES_FR = [
     "name": "Applications sur mesure",
     "summary": "Web apps et PWA, notre point fort, ainsi que des applications iOS et Android natives ou hybrides, connectées à vos systèmes.",
     "title": "Applications sur mesure, web apps et PWA · Arel Group",
-    "description": "Développement d’applications sur mesure : web apps, PWA et apps iOS et Android natives ou hybrides. Dès 2 000 € HT, première version en 2 mois environ.",
+    "description": "Développement d’applications sur mesure : web apps, PWA et apps iOS et Android natives ou hybrides. Dès 2 000 € HT, analyse gratuite de 30 minutes.",
     "h1": [
       "Développement d’applications sur mesure,",
       "pour le navigateur et le smartphone."
     ],
     "lead": "Développer une application sur mesure, c’est construire un outil pour votre travail ou pour vos clients, au lieu de vous adapter à une application pensée pour tout le monde. Ce peut être une web app utilisée dans le navigateur, une PWA qui s’installe sur le téléphone sans passer par les stores, ou une application iOS et Android.",
-    "lead2": "Les web apps et les PWA sont notre point fort : un seul produit qui fonctionne sur ordinateur, tablette et smartphone, coûte moins cher que deux applications séparées et se met à jour instantanément. Quand les stores sont nécessaires, nous développons des applications iOS et Android natives ou hybrides. La première version est en service en 2 mois environ.",
+    "lead2": "Les web apps et les PWA sont notre point fort : un seul produit qui fonctionne sur ordinateur, tablette et smartphone, coûte moins cher que deux applications séparées et se met à jour instantanément. Quand les stores sont nécessaires, nous développons des applications iOS et Android natives ou hybrides.",
     "signs": {
       "title": "Quand une application sur mesure est utile",
       "items": [
@@ -867,8 +867,8 @@ export const SERVICES_FR = [
         ],
         [
           "Délais",
-          "2 mois environ",
-          "pour la première version en service. Les applications plus importantes sont livrées par étapes."
+          "dans le devis",
+          "fixés par écrit après l’analyse. Les applications plus importantes sont livrées par étapes."
         ],
         [
           "Assistance",
@@ -899,7 +899,7 @@ export const SERVICES_FR = [
       ],
       [
         "Combien de temps faut-il ?",
-        "Environ 2 mois pour la première version en service. Pour les applications plus importantes, on commence par les fonctions essentielles et on ajoute le reste par étapes."
+        "Cela dépend des fonctions : nous écrivons les délais dans le devis après l’analyse gratuite. Pour les applications plus importantes, on commence par les fonctions essentielles et on ajoute le reste par étapes."
       ],
       [
         "Quelle différence entre web app, PWA et application native ?",

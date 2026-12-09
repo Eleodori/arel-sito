@@ -1,5 +1,10 @@
 # DECISIONS
 
+## 2026-12-09 · Niente tempi di consegna, area servita europea, badge TechBehemoths
+- Tolti tutti i tempi ("circa 2 mesi", "circa 1 mese") dalle pagine servizio in 4 lingue e da llms.txt: i tempi si scrivono nel preventivo dopo l'analisi. Il box prezzi "Tempi" dice "nel preventivo"; le FAQ "Quanto tempo serve?" spiegano da cosa dipende.
+- areaServed (home e pagine servizio): Italia, Svizzera, Germania, Paesi Bassi, Belgio, Francia (`AREA_SERVED` in `src/lib/site.js`). Testo "Dove" del riquadro In breve: Italia ed Europa, anche da remoto. Obiettivo: clienti ovunque, non solo Perugia.
+- Badge di verifica TechBehemoths nel footer della home; `https://cdn.techbehemoths.com` aggiunto a img-src nella CSP.
+
 ## 2026-12-04 · Immagini di anteprima per lingua e LinkedIn
 - Immagini Open Graph rifatte con il titolo attuale, una per lingua: `public/og/home-it|en|fr|de.png` (1200×630). `Base.astro` usa quella della lingua della pagina. `home.png` resta (copia di quella italiana) per le anteprime già salvate altrove.
 - LinkedIn (`LINKEDIN` in `src/lib/site.js`): link nel footer di home, pagina Servizi e pagine servizio, e in `sameAs` dei dati strutturati.

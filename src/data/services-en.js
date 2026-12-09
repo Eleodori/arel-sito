@@ -8,13 +8,13 @@ export const SERVICES_EN = [
     "name": "Custom management software",
     "summary": "Orders, stock, customers and jobs in software built around your processes and connected to the tools you already use.",
     "title": "Custom management software for SMEs · Arel Group",
-    "description": "Custom management software for SMEs: orders, stock and customers, connected to the tools you already use. From €3,500, first version in about 2 months.",
+    "description": "Custom management software for SMEs: orders, stock and customers, connected to the tools you already use. From €3,500, free 30-minute analysis.",
     "h1": [
       "Custom management software,",
       "built around how you work."
     ],
     "lead": "Custom management software is built around the way your company actually works: orders, stock, customers, jobs, price lists. You don't adapt to a program designed for everyone: the program adapts to you, and grows with your business.",
-    "lead2": "We build web-based management software for SMEs: from scratch, or alongside the tools you already use. We connect it to your current management system, your CRM, your e-commerce and your Excel files, so each system keeps doing its job and data flows between them without copy-paste. The first version is in use in about 2 months.",
+    "lead2": "We build web-based management software for SMEs: from scratch, or alongside the tools you already use. We connect it to your current management system, your CRM, your e-commerce and your Excel files, so each system keeps doing its job and data flows between them without copy-paste.",
     "signs": {
       "title": "When you need custom management software",
       "items": [
@@ -90,8 +90,8 @@ export const SERVICES_EN = [
         ],
         [
           "Timeline",
-          "about 2 months",
-          "for the first version in use. Larger projects are released in phases, starting with the features that save the most time."
+          "in the quote",
+          "agreed in writing after the analysis. Larger projects are released in phases, starting with the features that save the most time."
         ],
         [
           "Support",
@@ -123,7 +123,7 @@ export const SERVICES_EN = [
       ],
       [
         "How long does it take to build?",
-        "About 2 months for the first version in use. In larger projects we start with the features that save the most time and add the rest in phases."
+        "It depends on the features: we put the timeline in writing in the quote after the free analysis. In larger projects we start with the features that save the most time and add the rest in phases."
       ],
       [
         "Custom or off-the-shelf software: which is better?",
@@ -160,7 +160,7 @@ export const SERVICES_EN = [
       "connected to everything else."
     ],
     "lead": "Custom e-commerce development starts from the way you sell: catalogue, prices, shipping, B2B customers, marketplaces. Instead of piling up plugins and modules that get in each other's way, we write the code you need and connect your shop to your management software, Amazon and the other tools you use.",
-    "lead2": "We work with WooCommerce and PrestaShop: we build new online shops, fix existing ones and develop custom plugins and modules for SMEs all over Italy. A complete e-commerce site is live in about 2 months.",
+    "lead2": "We work with WooCommerce and PrestaShop: we build new online shops, fix existing ones and develop custom plugins and modules for SMEs all over Italy.",
     "signs": {
       "title": "When you need an e-commerce developer",
       "items": [
@@ -236,17 +236,17 @@ export const SERVICES_EN = [
         [
           "E-commerce",
           "€3,000 – €9,000",
-          "excl. VAT, on WooCommerce or PrestaShop. From an essential online shop to a complete one with bespoke features, in about 2 months."
+          "excl. VAT, on WooCommerce or PrestaShop. From an essential online shop to a complete one with bespoke features."
         ],
         [
           "PrestaShop modules",
           "€150 – €1,000",
-          "excl. VAT. A custom module for a specific feature, in about 1 month."
+          "excl. VAT. A custom module for a specific feature."
         ],
         [
           "Integrations",
           "€500 – €2,000",
-          "excl. VAT. Connection to your management software or Amazon, in about 1 month."
+          "excl. VAT. Connection to your management software or Amazon."
         ],
         [
           "Support",
@@ -278,7 +278,7 @@ export const SERVICES_EN = [
       ],
       [
         "How long does it take?",
-        "About 2 months for a complete online shop; a simpler site is ready sooner. Connecting your management software or Amazon takes about 1 month."
+        "It depends on features and integrations: we put the timeline in writing in the quote after the free analysis. A simpler site is ready sooner than a complete online shop."
       ],
       [
         "WooCommerce or PrestaShop: which is better?",
@@ -397,7 +397,7 @@ export const SERVICES_EN = [
         [
           "Connections",
           "€500 – €2,000",
-          "excl. VAT, one-off. Amazon connected to your online shop or management software, in about 1 month."
+          "excl. VAT, one-off. Amazon connected to your online shop or management software."
         ],
         [
           "Initial analysis",
@@ -479,7 +479,7 @@ export const SERVICES_EN = [
       "that work inside your processes."
     ],
     "lead": "An AI agent for business is software that uses artificial intelligence to do a specific task for you: answering customers, reading emails and documents, extracting data, drafting replies. We connect it to the tools you already use, so repetitive work gets done on its own and people can focus on the rest.",
-    "lead2": "We build chatbots for websites and WhatsApp, agents that work on emails and documents, and business process automation with n8n, Make or custom code. The first agent is in use in about 2 months.",
+    "lead2": "We build chatbots for websites and WhatsApp, agents that work on emails and documents, and business process automation with n8n, Make or custom code.",
     "signs": {
       "title": "When an AI agent makes a difference",
       "items": [
@@ -559,8 +559,8 @@ export const SERVICES_EN = [
         ],
         [
           "Timeline",
-          "about 2 months",
-          "from the first analysis to the agent in use, tested on your real data."
+          "in the quote",
+          "agreed in writing after the analysis, tested on your real data before going live."
         ],
         [
           "Usage costs",
@@ -592,7 +592,7 @@ export const SERVICES_EN = [
       ],
       [
         "How long does it take?",
-        "About 2 months from the first analysis to the agent in use, tested on your real data before it goes to work."
+        "It depends on the work to automate: we put the timeline in writing in the quote after the free analysis. Before it goes to work, the agent is tested on your real data."
       ],
       [
         "What is the difference between automation and an AI agent?",
@@ -629,7 +629,7 @@ export const SERVICES_EN = [
       "planned so you keep your data and traffic."
     ],
     "lead": "An e-commerce migration moves your online shop from one platform to another, for example from Magento to WooCommerce or from PrestaShop to WooCommerce, taking products, customers, orders and page addresses with it. Done well, customers barely notice and Google keeps finding you.",
-    "lead2": "We migrate to WooCommerce and PrestaShop from Magento, Shopify and between the two, and upgrade old PrestaShop versions. A complete migration takes about 2 months.",
+    "lead2": "We migrate to WooCommerce and PrestaShop from Magento, Shopify and between the two, and upgrade old PrestaShop versions.",
     "signs": {
       "title": "When it makes sense to migrate",
       "items": [
@@ -705,8 +705,8 @@ export const SERVICES_EN = [
         ],
         [
           "Timeline",
-          "about 2 months",
-          "for a complete migration, tested before the switch."
+          "in the quote",
+          "agreed in writing after the analysis; the migration is tested before the switch."
         ],
         [
           "Support",
@@ -755,7 +755,7 @@ export const SERVICES_EN = [
       ],
       [
         "How long does it take?",
-        "About 2 months for a complete migration. The new shop is prepared separately and goes live only when it is ready and tested."
+        "It depends on how many products, orders and pages there are: we put the timeline in writing in the quote after the free analysis. The new shop is prepared separately and goes live only when it is ready and tested."
       ],
       [
         "Will we lose our Google rankings?",
@@ -786,13 +786,13 @@ export const SERVICES_EN = [
     "name": "Custom app development",
     "summary": "Web apps and PWAs, our strength, plus native or hybrid iOS and Android apps, connected to your systems.",
     "title": "Custom app development, web apps and PWAs · Arel Group",
-    "description": "Custom app development for businesses: web apps, PWAs and native or hybrid iOS and Android apps. From €2,000 excl. VAT, first version in about 2 months.",
+    "description": "Custom app development for businesses: web apps, PWAs and native or hybrid iOS and Android apps. From €2,000 excl. VAT, free 30-minute analysis.",
     "h1": [
       "Custom app development,",
       "for the browser and the smartphone."
     ],
     "lead": "Custom app development means building a tool for your work or your customers, instead of adapting to an app designed for everyone. It can be a web app used in the browser, a PWA that installs on the phone without going through the stores, or an iOS and Android app.",
-    "lead2": "Web apps and PWAs are our strength: one product that works on computers, tablets and smartphones, costs less than two separate apps and updates instantly. When the stores are needed, we build native or hybrid iOS and Android apps. The first version is in use in about 2 months.",
+    "lead2": "Web apps and PWAs are our strength: one product that works on computers, tablets and smartphones, costs less than two separate apps and updates instantly. When the stores are needed, we build native or hybrid iOS and Android apps.",
     "signs": {
       "title": "When you need a custom app",
       "items": [
@@ -868,8 +868,8 @@ export const SERVICES_EN = [
         ],
         [
           "Timeline",
-          "about 2 months",
-          "for the first version in use. Larger apps are released in phases."
+          "in the quote",
+          "agreed in writing after the analysis. Larger apps are released in phases."
         ],
         [
           "Support",
@@ -900,7 +900,7 @@ export const SERVICES_EN = [
       ],
       [
         "How long does it take?",
-        "About 2 months for the first version in use. For larger apps we start with the most important features and add the rest in phases."
+        "It depends on the features: we put the timeline in writing in the quote after the free analysis. For larger apps we start with the most important features and add the rest in phases."
       ],
       [
         "What is the difference between a web app, a PWA and a native app?",

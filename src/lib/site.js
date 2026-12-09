@@ -12,3 +12,5 @@ export const waLink = (text) => `https://wa.me/${WHATSAPP}?text=${encodeURICompo
 // a capire che sono la stessa azienda. Solo profili reali e attivi.
 export const LINKEDIN = 'https://www.linkedin.com/in/arelgroup/';
 export const SAME_AS = [LINKEDIN];
+// Paesi serviti (areaServed nei dati strutturati): obiettivo clienti in tutta Italia ed Europa, non solo Perugia
+export const AREA_SERVED = ['Italy', 'Switzerland', 'Germany', 'Netherlands', 'Belgium', 'France'];

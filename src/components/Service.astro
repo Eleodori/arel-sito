@@ -7,7 +7,7 @@ import Logo from './Logo.astro';
 import LangSwitch from './LangSwitch.astro';
 import { I18N, kernHtml, langPath } from '../i18n/index.js';
 import { UI, HUB, svcPath, findSvc, svcAlternates, switchHrefs, priceFrom, UPDATED, dateLabel } from '../data/services.js';
-import { SITE, LIVE, waLink, SAME_AS, LINKEDIN } from '../lib/site.js';
+import { SITE, LIVE, waLink, SAME_AS, LINKEDIN, AREA_SERVED } from '../lib/site.js';
 interface Props { s: any; lang: string }
 const { s, lang } = Astro.props;
 const T = I18N[lang];
@@ -62,7 +62,7 @@ const jsonld = {
       description: s.lead,
       url,
       inLanguage: lang,
-      areaServed: { '@type': 'Country', name: U.country },
+      areaServed: AREA_SERVED.map((name) => ({ '@type': 'Country', name })),
       provider: org,
       offers: {
         '@type': 'Offer',
