@@ -521,7 +521,7 @@ export const SERVICES_EN = [
     },
     "example": {
       "title": "An example: the AI Lab on this website",
-      "text": "The AI Lab on our home page is a real AI agent: it reads the idea you write, asks you a few targeted questions and prepares a first reading of the project, with features, phases and rough timelines. It has usage limits and abuse filters, like every agent we put into production. You can try it from the button at the bottom of the page."
+      "text": "The AI Lab on our home page is a real AI agent: it reads the idea you write, asks you a few targeted questions and prepares a first reading of the project, with features, tools and phases. It has usage limits and abuse filters, like every agent we put into production. You can try it from the button at the bottom of the page."
     },
     "compare": {
       "title": "Simple automation or AI agent?",

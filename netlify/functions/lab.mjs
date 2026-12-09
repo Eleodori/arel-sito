@@ -174,9 +174,9 @@ async function doBlueprint(lang, idea, qa) {
 <answers>
 ${answers}
 </answers>
-If this is a valid project idea: draft a first reading of the project in ${langName(lang)}. Never use the word "blueprint". Rules: stay within Arel's services; be concrete and specific to this idea; frame modules by the benefit they bring to the client; no prices or costs; durations are indicative ranges in weeks (like "2-3"); do not invent facts about the client — if something is unknown, put it in open_points.
+If this is a valid project idea: draft a first reading of the project in ${langName(lang)}. Never use the word "blueprint". Rules: stay within Arel's services; be concrete and specific to this idea; frame modules by the benefit they bring to the client; no prices or costs, and no durations, deadlines or timescales of any kind (timelines and costs are set in the written quote after the free analysis); do not invent facts about the client — if something is unknown, put it in open_points.
 Reply with only JSON of this shape, keys in this order:
-{"title":"project name, max 5 words","summary":"2 sentences","modules":[{"name":"max 4 words","description":"max 16 words"}],"stack":["technology"],"phases":[{"name":"max 4 words","weeks":"2-3","deliverable":"max 12 words"}],"open_points":["max 14 words"],"total_weeks":"10-14"}
+{"title":"project name, max 5 words","summary":"2 sentences","modules":[{"name":"max 4 words","description":"max 16 words"}],"stack":["technology"],"phases":[{"name":"max 4 words","deliverable":"max 12 words"}],"open_points":["max 14 words"]}
 Use 4-6 modules, 4-7 stack items, 3-5 phases, 2-4 open points.`, 1400);
   if (out && out.off_topic) return { error: "off_topic" };
   const arr = (a, n) => (Array.isArray(a) ? a.slice(0, n) : []);
@@ -184,9 +184,8 @@ Use 4-6 modules, 4-7 stack items, 3-5 phases, 2-4 open points.`, 1400);
     title: clean(out.title, 80), summary: clean(out.summary, 500),
     modules: arr(out.modules, 6).map(m => ({ name: clean(m && m.name, 60), description: clean(m && m.description, 200) })).filter(m => m.name),
     stack: arr(out.stack, 8).map(s => clean(s, 40)).filter(Boolean),
-    phases: arr(out.phases, 5).map(p => ({ name: clean(p && p.name, 60), weeks: clean(p && p.weeks, 12), deliverable: clean(p && p.deliverable, 160) })).filter(p => p.name),
+    phases: arr(out.phases, 5).map(p => ({ name: clean(p && p.name, 60), deliverable: clean(p && p.deliverable, 160) })).filter(p => p.name),
     open_points: arr(out.open_points, 4).map(s => clean(s, 200)).filter(Boolean),
-    total_weeks: clean(out.total_weeks, 16),
   };
   if (!bp.title || !bp.modules.length) return { error: "invalid_json" };
   return { blueprint: bp };

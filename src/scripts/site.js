@@ -471,9 +471,8 @@ function cleanBp(r){
     title:S(r.title, 80), summary:S(r.summary, 500),
     modules:arr(r.modules, 6).map(m => ({ name:S(m && m.name, 60), description:S(m && m.description, 200) })).filter(m => m.name),
     stack:arr(r.stack, 8).map(s => S(s, 40)).filter(Boolean),
-    phases:arr(r.phases, 5).map(p => ({ name:S(p && p.name, 60), weeks:S(p && p.weeks, 12), deliverable:S(p && p.deliverable, 160) })).filter(p => p.name),
-    open_points:arr(r.open_points, 4).map(s => S(s, 200)).filter(Boolean),
-    total_weeks:S(r.total_weeks, 16)
+    phases:arr(r.phases, 5).map(p => ({ name:S(p && p.name, 60), deliverable:S(p && p.deliverable, 160) })).filter(p => p.name),
+    open_points:arr(r.open_points, 4).map(s => S(s, 200)).filter(Boolean)
   };
   if (!bp.title || !bp.modules.length) throw { code:'invalid_json' };
   return bp;
@@ -578,9 +577,9 @@ function drawLab(){
     const sec = (label, content) => { const s = el('div', 'bp-sec'); s.append(el('h4', '', label), content); wrap.appendChild(s); };
     const mods = el('div', 'mods'); bp.modules.forEach(m => { const d = el('div', 'mod'); d.append(el('b', '', m.name), el('span', '', m.description)); mods.appendChild(d); }); sec(T('l_modules'), mods);
     if (bp.stack.length) { const st = el('div', 'stack'); bp.stack.forEach(s => st.appendChild(el('span', '', s))); sec(T('l_stack'), st); }
-    if (bp.phases.length) { const ph = el('div', 'phases'); bp.phases.forEach((p, i) => { const d = el('div', 'ph'); d.append(el('span', 'n', String(i+1).padStart(2,'0')), el('b', '', p.name), el('span', 'wk', p.weeks ? p.weeks + ' ' + T('u_weeks') : ''), el('span', 'd', p.deliverable)); ph.appendChild(d); }); sec(T('l_phases'), ph); }
+    if (bp.phases.length) { const ph = el('div', 'phases'); bp.phases.forEach((p, i) => { const d = el('div', 'ph'); d.append(el('span', 'n', String(i+1).padStart(2,'0')), el('b', '', p.name), el('span', 'd', p.deliverable)); ph.appendChild(d); }); sec(T('l_phases'), ph); }
     if (bp.open_points.length) { const ul = el('ul', 'open'); bp.open_points.forEach(o => ul.appendChild(el('li', '', o))); sec(T('l_open'), ul); }
-    if (bp.total_weeks) { const tot = el('div', 'total'); tot.append(el('span', '', T('l_total')), el('b', '', bp.total_weeks + ' ' + T('u_weeks'))); wrap.appendChild(tot); }
+    { const tot = el('div', 'total'); tot.append(el('span', '', T('l_total')), el('b', '', T('l_quote'))); wrap.appendChild(tot); }
     body.appendChild(wrap);
     body.appendChild(el('p', 'bp-next', T('bp_next')));
     const acts = el('div', 't-actions');
@@ -599,9 +598,9 @@ function briefText(){
   lab.questions.forEach((q, i) => { if (lab.answers[i]) L.push('- ' + q.text + ' → ' + lab.answers[i]); });
   L.push('', T('l_modules').toUpperCase()); b.modules.forEach(m => L.push('- ' + m.name + ': ' + m.description));
   L.push('', T('l_stack').toUpperCase() + ': ' + b.stack.join(', '));
-  L.push('', T('l_phases').toUpperCase()); b.phases.forEach(p => L.push('- ' + p.name + ' (' + p.weeks + ' ' + T('u_weeks') + '): ' + p.deliverable));
+  L.push('', T('l_phases').toUpperCase()); b.phases.forEach(p => L.push('- ' + p.name + ': ' + p.deliverable));
   if (b.open_points.length) { L.push('', T('l_open').toUpperCase()); b.open_points.forEach(o => L.push('- ' + o)); }
-  L.push('', T('l_total') + ': ' + b.total_weeks + ' ' + T('u_weeks'));
+  L.push('', T('l_total') + ': ' + T('l_quote'));
   return L.join('\n');
 }
 function copyBrief(){

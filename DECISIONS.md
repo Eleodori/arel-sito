@@ -1,5 +1,9 @@
 # DECISIONS
 
+## 2026-12-09 · Lab AI senza tempi, badge TechBehemoths nella privacy
+- Il Lab AI non mostra più settimane né "tempi di massima", né nella demo né nelle bozze generate: il prompt in `lab.mjs` vieta durate e scadenze, le fasi hanno solo nome e risultato. Il riquadro finale dice "Tempi e costi: nel preventivo, dopo l'analisi gratuita" (`l_total`, `l_quote`; tolto `u_weeks`). Stessa correzione nella descrizione del Lab, nei messaggi di attesa, nella FAQ "agenti AI" delle pagine servizio e in llms.txt.
+- Privacy (4 lingue, aggiornata al 9/12/2026): paragrafo sul badge TechBehemoths caricato da cdn.techbehemoths.com, con TechBehemoths come titolare autonomo e base giuridica nel legittimo interesse (`priv_share_tb`).
+
 ## 2026-12-09 · Niente tempi di consegna, area servita europea, badge TechBehemoths
 - Tolti tutti i tempi ("circa 2 mesi", "circa 1 mese") dalle pagine servizio in 4 lingue e da llms.txt: i tempi si scrivono nel preventivo dopo l'analisi. Il box prezzi "Tempi" dice "nel preventivo"; le FAQ "Quanto tempo serve?" spiegano da cosa dipende.
 - areaServed (home e pagine servizio): Italia, Svizzera, Germania, Paesi Bassi, Belgio, Francia (`AREA_SERVED` in `src/lib/site.js`). Testo "Dove" del riquadro In breve: Italia ed Europa, anche da remoto. Obiettivo: clienti ovunque, non solo Perugia.

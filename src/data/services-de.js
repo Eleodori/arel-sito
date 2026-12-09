@@ -522,7 +522,7 @@ export const SERVICES_DE = [
     },
     "example": {
       "title": "Ein Beispiel: das KI-Lab auf dieser Website",
-      "text": "Das KI-Lab auf unserer Startseite ist ein echter KI-Agent: Es liest die Idee, die Sie schreiben, stellt Ihnen ein paar gezielte Fragen und erstellt eine Ersteinschätzung des Projekts mit Funktionen, Phasen und groben Zeitrahmen. Es hat Nutzungsgrenzen und Filter gegen Missbrauch, wie jeder Agent, den wir in Betrieb nehmen. Sie können es über die Schaltfläche unten auf der Seite ausprobieren."
+      "text": "Das KI-Lab auf unserer Startseite ist ein echter KI-Agent: Es liest die Idee, die Sie schreiben, stellt Ihnen ein paar gezielte Fragen und erstellt eine Ersteinschätzung des Projekts mit Funktionen, Werkzeugen und Phasen. Es hat Nutzungsgrenzen und Filter gegen Missbrauch, wie jeder Agent, den wir in Betrieb nehmen. Sie können es über die Schaltfläche unten auf der Seite ausprobieren."
     },
     "compare": {
       "title": "Einfache Automatisierung oder KI-Agent?",

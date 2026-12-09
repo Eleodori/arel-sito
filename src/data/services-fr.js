@@ -520,7 +520,7 @@ export const SERVICES_FR = [
     },
     "example": {
       "title": "Un exemple : le Lab IA de ce site",
-      "text": "Le Lab IA de notre page d’accueil est un véritable agent IA : il lit l’idée que vous écrivez, vous pose quelques questions ciblées et prépare une première lecture du projet, avec fonctions, étapes et délais indicatifs. Il a des limites d’utilisation et des filtres contre les abus, comme chaque agent que nous mettons en production. Vous pouvez l’essayer avec le bouton en bas de page."
+      "text": "Le Lab IA de notre page d’accueil est un véritable agent IA : il lit l’idée que vous écrivez, vous pose quelques questions ciblées et prépare une première lecture du projet, avec fonctions, outils et étapes. Il a des limites d’utilisation et des filtres contre les abus, comme chaque agent que nous mettons en production. Vous pouvez l’essayer avec le bouton en bas de page."
     },
     "compare": {
       "title": "Automatisation simple ou agent IA ?",

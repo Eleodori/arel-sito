@@ -274,7 +274,7 @@ export const SERVIZI = [
     },
     example: {
       title: 'Un esempio: il Lab AI di questo sito',
-      text: "Il Lab AI nella nostra home è un agente AI vero: legge l'idea che scrivi, ti fa qualche domanda mirata e prepara una prima bozza del progetto, con funzioni, fasi e tempi di massima. Ha limiti di utilizzo e filtri contro gli abusi, come ogni agente che mettiamo in produzione. Puoi provarlo dal pulsante in fondo alla pagina.",
+      text: "Il Lab AI nella nostra home è un agente AI vero: legge l'idea che scrivi, ti fa qualche domanda mirata e prepara una prima bozza del progetto, con funzioni, strumenti e fasi. Ha limiti di utilizzo e filtri contro gli abusi, come ogni agente che mettiamo in produzione. Puoi provarlo dal pulsante in fondo alla pagina.",
     },
     compare: {
       title: 'Automazione semplice o agente AI?',

@@ -15,7 +15,7 @@ export const kernHtml = (html) =>
   html.replace(/(^|>)([^<]+)/g, (m, gt, text) => gt + text.replace(/([rf])(?=t)/g, '<span class="kp">$1</span>'));
 
 /** Stringhe che servono allo script client (Lab AI, moduli, schede dei problemi, messaggi). */
-const CLIENT = /^(p\d_|pp\d|pf\d|note_|ex\d|b_|t_|e_|l_|f_|p_analyze|p_generate|bp_|u_weeks|mode_|lab_free|privacy_|a_sent)/;
+const CLIENT = /^(p\d_|pp\d|pf\d|note_|ex\d|b_|t_|e_|l_|f_|p_analyze|p_generate|bp_|mode_|lab_free|privacy_|a_sent)/;
 export function clientStrings(lang) {
   const all = I18N[lang], out = {};
   for (const k of Object.keys(all)) if (CLIENT.test(k) && !k.startsWith('priv_')) out[k] = all[k];
