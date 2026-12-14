@@ -566,6 +566,7 @@ export const SERVIZI = [
     },
     course: { workloads: [['PT4H', 60], ['PT8H', 110]], onsite: 'Umbria' },
     where: 'Online in diretta in tutta Italia; in presenza solo in Umbria',
+    guide: ['Leggi la guida: obbligo di formazione AI Act, cosa deve fare la tua azienda', '/guide/obbligo-formazione-ai-act/'],
     steps: [
       ['Contatto', 'Ci dici quante persone vuoi formare, con quali ruoli e quali strumenti AI usate.'],
       ['Programma', 'Adattiamo esempi ed esercitazioni al tuo settore e ai tuoi strumenti.'],

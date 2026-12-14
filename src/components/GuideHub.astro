@@ -1,0 +1,59 @@
+---
+// Elenco delle guide: /guide/ (solo italiano). Contenuti in src/data/guide.js.
+import Base from '../layouts/Base.astro';
+import Logo from './Logo.astro';
+import LangSwitch from './LangSwitch.astro';
+import { I18N, kernHtml, langPath } from '../i18n/index.js';
+import { UI, HUB, dateLabel } from '../data/services.js';
+import { GUIDE_HUB, GUIDE_HUB_PAGE as P, GUIDES, guidePath } from '../data/guide.js';
+import { SITE, LIVE, LINKEDIN } from '../lib/site.js';
+const lang = 'it';
+const T = I18N[lang];
+const U = UI[lang];
+const home = langPath(lang);
+const url = new URL(GUIDE_HUB, SITE).href;
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'CollectionPage', '@id': url, url, name: P.title, description: P.description, inLanguage: lang, dateModified: P.updated,
+      mainEntity: { '@type': 'ItemList', itemListElement: GUIDES.map((g, i) => ({ '@type': 'ListItem', position: i + 1, name: g.name, url: new URL(guidePath(g), SITE).href })) },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: U.home, item: new URL(home, SITE).href },
+        { '@type': 'ListItem', position: 2, name: P.name, item: url },
+      ],
+    },
+  ],
+};
+---
+<Base lang={lang} path={GUIDE_HUB} title={P.title} description={P.description} jsonld={jsonld}>
+<div class="glow" aria-hidden="true"></div>
+<header class="nav"><div class="wrap nav-in"><a class="logo" href={home} aria-label="Arel Group, home"><Logo /></a><nav class="nav-links nav-keep1" aria-label={T.nav_aria}><a href={HUB[lang]}>{U.services}</a><a href={home + '#lab'}>{T.nav_lab}</a><a href={home + '#faq'}>{T.nav_faq}</a><a class="nav-new" href="/servizi/formazione-ai-act/">Formazione AI Act</a></nav><div class="nav-right"><LangSwitch lang={lang} hrefs={{}} /><a class="btn btn-primary btn-sm" href={home + '#contatti'}>{T.nav_cta}</a></div></div></header>
+<main class="svc">
+  <div class="wrap">
+    <nav class="crumbs" aria-label={U.crumbs}><a href={home}>{U.home}</a> <span aria-hidden="true">›</span> <span aria-current="page">{P.name}</span></nav>
+    <div class="svc-hero">
+      <p class="eyebrow">{P.name}</p>
+      <h1><span set:html={kernHtml(P.h1[0])}></span> <span class="accent" set:html={kernHtml(P.h1[1])}></span></h1>
+      <p class="svc-lead">{P.lead}</p>
+    </div>
+  </div>
+  <section class="svc-sec"><div class="wrap">
+    <div class="svc-cards hub-cards">{GUIDES.map((g) => (
+      <a class="svc-card svc-link" href={guidePath(g)}>
+        <h2 class="hub-t">{g.name}</h2>
+        <p>{g.card}</p>
+        <p class="hub-price">Aggiornata il {dateLabel(lang, g.updated)}</p>
+        <span class="svc-go">Leggi la guida <span aria-hidden="true">→</span></span>
+      </a>
+    ))}</div>
+  </div></section>
+</main>
+<footer><div class="wrap"><div class="foot-bottom">
+  <span>© 2026 AREL GROUP S.R.L.S. · {T.vat_label} 04043580549 · Via di Ponente 37, 06132 Perugia (PG) · <a href="mailto:info@arelgroup.it">info@arelgroup.it</a> · <a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a></span>
+  <span>{!LIVE && <><span>{T.foot_proto}</span> · </>}<a href={langPath(lang, 'privacy/')}>{T.privacy_link}</a> · <button type="button" class="linkbtn" data-ck-open>{T.ck_prefs}</button></span>
+</div></div></footer>
+</Base>

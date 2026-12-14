@@ -31,7 +31,7 @@ export default defineConfig({
       i18n: { defaultLocale: 'it', locales: { it: 'it', en: 'en', fr: 'fr', de: 'de' } },
       serialize(item) {
         if (ALT.has(item.url)) item.links = ALT.get(item.url);
-        else if (item.url.includes('/software-house/')) delete item.links;  // pagine città: solo italiano
+        else if (item.url.includes('/software-house/') || item.url.includes('/guide/')) delete item.links;  // pagine città e guide: solo italiano
         return item;
       },
     }),
