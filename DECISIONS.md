@@ -5,6 +5,12 @@
 - Non presi: conto alla rovescia sugli sconti, numero di ore gonfiato, certificazioni: l'art. 4 non chiede un formato né un attestato standard.
 - Da aggiungere quando Luca e Michele mandano due righe vere: sezione "Chi tiene il corso".
 
+## 2026-12-14 · Ricerche col nome: privacy fuori da Google, profili ufficiali in sameAs
+- Search Console (28 giorni): 355 impressioni, 12 clic, posizione media 19,5. Circa tre quarti sono ricerche di altre "Arel" (arel, arel serrature, arelcraft, aryl group; Israele 54 impressioni). Per "arel group" la home è in 5ª posizione e la privacy inglese usciva al suo posto (37 impressioni).
+- Pagine privacy in `noindex, follow` (4 lingue) e fuori dalla sitemap; in `Base.astro` il noindex in produzione ora lascia seguire i link.
+- `SAME_AS` (src/lib/site.js): oltre a LinkedIn, i profili ufficiali Clutch, GoodFirms, Sortlist e TechBehemoths, per distinguere Arel Group dalle omonime.
+- Prime ricerche commerciali vere: "agenzia amazon", "ki-agenten" (pagina DE), una domanda su API di checkout.
+
 ## 2026-12-09 · Pagine Milano e Torino
 - Keyword Planner (Italia, nov 2025-ott 2026): "software house" + Roma, Milano, Torino 100-1.000 ricerche al mese; Bologna, Firenze, Padova, Verona, Venezia, Treviso, Vicenza, Lugano, Ticino 10-100; Trieste nessun dato. "sviluppo app" e "sviluppo software" + città 10-100; "gestionale su misura" + città nessun dato. Quindi dopo Roma: Milano e Torino.
 - Stessa struttura di Roma, testi davvero diversi: settori verificati (Milano: moda e design, spostamento verso il terziario; Torino: automotive, export anche di aerospazio e macchinari, manifattura che acquista servizi avanzati), FAQ proprie (Milano: "perché una software house di Perugia?", inglese; Torino: ERP e macchinari, server propri), prezzi in breve diversi. Tutte "da remoto o in sede".
