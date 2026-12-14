@@ -36,6 +36,7 @@ const course = s.course && {
   url,
   inLanguage: lang,
   provider: org,
+  ...(s.program ? { syllabusSections: s.program.cols.map(([name, items]) => ({ '@type': 'Syllabus', name, description: items.join(' ') })) } : {}),
   offers: s.course.workloads.map(([, price]) => ({ '@type': 'Offer', category: 'Paid', price, priceCurrency: 'EUR' })),
   hasCourseInstance: [
     ...s.course.workloads.map(([w]) => ({ '@type': 'CourseInstance', courseMode: 'Online', courseWorkload: w, inLanguage: lang })),
@@ -124,6 +125,12 @@ const jsonld = {
     <h2 set:html={kernHtml(s.features.title)}></h2>
     <div class="svc-cards">{s.features.items.map(([t, d]) => <div class="svc-card"><h3>{t}</h3><p>{d}</p></div>)}</div>
   </div></section>
+
+  {s.program && <section class="svc-sec" id="programma"><div class="wrap">
+    <h2 set:html={kernHtml(s.program.title)}></h2>
+    <p class="svc-p">{s.program.intro}</p>
+    <div class="svc-vs">{s.program.cols.map(([t, items]) => <div class="svc-card"><h3>{t}</h3><ul class="svc-list sm">{items.map((x) => <li>{x}</li>)}</ul></div>)}</div>
+  </div></section>}
 
   {s.example && <section class="svc-sec"><div class="wrap">
     <h2 set:html={kernHtml(s.example.title)}></h2>

@@ -26,7 +26,7 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
-      filter: (page) => !page.includes('/404'),
+      filter: (page) => !page.includes('/404') && !page.includes('/privacy'),  // privacy in noindex: fuori dalla sitemap
       // alternative di lingua (hreflang) nella sitemap: / = it, /en/, /fr/, /de/
       i18n: { defaultLocale: 'it', locales: { it: 'it', en: 'en', fr: 'fr', de: 'de' } },
       serialize(item) {

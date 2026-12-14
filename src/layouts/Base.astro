@@ -24,7 +24,8 @@ const alternates = alt ? alt.map((a) => ({ l: a.l, href: new URL(a.path, SITE).h
 const xDefault = alt ? alternates.find((a) => a.l === DEFAULT_LANG)?.href
   : translated ? new URL(langPath(DEFAULT_LANG, sub), SITE).href : undefined;
 const ogAlt = alternates.map((a) => a.l).filter((l) => l !== lang);
-const robots = LIVE && !noindex ? 'index, follow' : 'noindex, nofollow';
+// noindex sulle pagine di servizio (privacy, 404): fuori da Google ma i link restano seguiti
+const robots = !LIVE ? 'noindex, nofollow' : noindex ? 'noindex, follow' : 'index, follow';
 const C = I18N[lang];
 ---
 <!doctype html>
