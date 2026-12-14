@@ -119,6 +119,7 @@ const jsonld = {
   <section class="svc-sec"><div class="wrap">
     <h2 set:html={kernHtml(s.signs.title)}></h2>
     <ul class="svc-list">{s.signs.items.map((x) => <li>{x}</li>)}</ul>
+    {s.guide && <p class="svc-p city-more"><a href={s.guide[1]}>{s.guide[0]} <span aria-hidden="true">→</span></a></p>}
   </div></section>
 
   <section class="svc-sec"><div class="wrap">

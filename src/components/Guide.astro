@@ -1,0 +1,126 @@
+---
+// Guida informativa: /guide/<slug>/ (solo italiano). Contenuti in src/data/guide.js.
+// JSON-LD: Article + BreadcrumbList + FAQPage. Nessun JavaScript: FAQ con <details>.
+import Base from '../layouts/Base.astro';
+import Logo from './Logo.astro';
+import LangSwitch from './LangSwitch.astro';
+import { I18N, kernHtml, langPath } from '../i18n/index.js';
+import { UI, HUB, svcPath, findSvc, priceFrom, dateLabel } from '../data/services.js';
+import { GUIDE_HUB, GUIDE_HUB_PAGE, guidePath } from '../data/guide.js';
+import { SITE, LIVE, waLink, SAME_AS, LINKEDIN } from '../lib/site.js';
+interface Props { g: any }
+const { g } = Astro.props;
+const lang = 'it';
+const T = I18N[lang];
+const U = UI[lang];
+const home = langPath(lang);
+const wa = waLink(T.wa_text);
+const path = guidePath(g);
+const url = new URL(path, SITE).href;
+const svc = findSvc(lang, g.service);
+const svcHref = svc ? svcPath(lang, svc) : HUB[lang];
+const svcPrice = svc ? U.from + ' ' + priceFrom(lang, svc.price.range[0]).replace(/ €/g, ' €') + (svc.perPerson ? ' ' + U.person : '') + ', ' + U.vatEx : '';
+const org = { '@type': 'Organization', '@id': SITE + '/#org', name: 'Arel Group', url: SITE + '/', ...(SAME_AS.length ? { sameAs: SAME_AS } : {}) };
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': url + '#article',
+      headline: g.h1.join(' '),
+      description: g.description,
+      url,
+      mainEntityOfPage: url,
+      inLanguage: lang,
+      datePublished: g.published,
+      dateModified: g.updated,
+      author: org,
+      publisher: org,
+      ...(svc ? { mentions: { '@type': 'Course', name: svc.name, url: new URL(svcHref, SITE).href } } : {}),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: U.home, item: new URL(home, SITE).href },
+        { '@type': 'ListItem', position: 2, name: GUIDE_HUB_PAGE.name, item: new URL(GUIDE_HUB, SITE).href },
+        { '@type': 'ListItem', position: 3, name: g.name, item: url },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      inLanguage: lang,
+      mainEntity: g.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+    },
+  ],
+};
+---
+<Base lang={lang} path={path} title={g.title} description={g.description} jsonld={jsonld}>
+<div class="glow" aria-hidden="true"></div>
+<header class="nav"><div class="wrap nav-in"><a class="logo" href={home} aria-label="Arel Group, home"><Logo /></a><nav class="nav-links nav-keep1" aria-label={T.nav_aria}><a href={HUB[lang]}>{U.services}</a><a href={home + '#lab'}>{T.nav_lab}</a><a href={home + '#faq'}>{T.nav_faq}</a><a class="nav-new" href="/servizi/formazione-ai-act/">Formazione AI Act</a></nav><div class="nav-right"><LangSwitch lang={lang} hrefs={{}} /><a class="btn btn-primary btn-sm" href={home + '#contatti'}>{T.nav_cta}</a></div></div></header>
+<main class="svc">
+  <article>
+  <div class="wrap">
+    <nav class="crumbs" aria-label={U.crumbs}><a href={home}>{U.home}</a> <span aria-hidden="true">›</span> <a href={GUIDE_HUB}>{GUIDE_HUB_PAGE.name}</a> <span aria-hidden="true">›</span> <span aria-current="page">{g.name}</span></nav>
+    <div class="svc-hero">
+      <p class="eyebrow">{g.eyebrow}</p>
+      <h1><span set:html={kernHtml(g.h1[0])}></span> <span class="accent" set:html={kernHtml(g.h1[1])}></span></h1>
+      <p class="svc-lead">{g.lead}</p>
+      <dl class="svc-brief guide-brief" aria-label={U.brief}>
+        {g.brief.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}
+      </dl>
+      <p class="svc-updated">{U.updated} <time datetime={g.updated}>{dateLabel(lang, g.updated)}</time></p>
+    </div>
+  </div>
+
+  {g.sections.map((s) => <section class="svc-sec"><div class="wrap">
+    <h2 set:html={kernHtml(s.title)}></h2>
+    <p class="svc-p">{s.text}</p>
+    <ul class="svc-list">{s.items.map((x) => <li>{x}</li>)}</ul>
+  </div></section>)}
+
+  <section class="svc-sec"><div class="wrap">
+    <h2 set:html={kernHtml(g.stepsTitle)}></h2>
+    <ol class="svc-steps">{g.steps.map(([t, d]) => <li><h3>{t}</h3><p>{d}</p></li>)}</ol>
+  </div></section>
+
+  <section class="svc-sec"><div class="wrap">
+    <h2 set:html={kernHtml(g.timelineTitle)}></h2>
+    <dl class="svc-brief guide-time">
+      {g.timeline.map(([d, t]) => <div><dt>{d}</dt><dd>{t}</dd></div>)}
+    </dl>
+  </div></section>
+
+  <section class="svc-sec"><div class="wrap">
+    <h2 set:html={kernHtml(g.risk.title)}></h2>
+    <p class="svc-p">{g.risk.text}</p>
+    <ul class="svc-list">{g.risk.items.map((x) => <li>{x}</li>)}</ul>
+  </div></section>
+
+  <section class="svc-sec" id="faq"><div class="wrap faq-grid">
+    <h2>{U.faq}</h2>
+    <div class="faq">{g.faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}</div>
+  </div></section>
+
+  <section class="svc-sec"><div class="wrap">
+    <div class="cta-box">
+      <h2 set:html={kernHtml(g.cta[0])}></h2>
+      <p class="svc-p">{g.cta[1]}{svcPrice && <> {svcPrice[0].toUpperCase() + svcPrice.slice(1)}.</>}</p>
+      <div class="svc-ctas">
+        <a class="btn btn-primary" href={svcHref}><span>Vedi il corso AI Act</span><span class="arr">→</span></a>
+        <a class="btn btn-ghost" href={home + '#contatti'}>Richiedi informazioni</a>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="svc-sec"><div class="wrap">
+    <h2>Fonti</h2>
+    <ul class="svc-list sm">{g.sources.map(([t, href]) => <li>{href ? <a class="guide-src" href={href} target="_blank" rel="noopener">{t}</a> : t}</li>)}</ul>
+    <p class="svc-updated">Guida informativa: non sostituisce una consulenza legale.</p>
+  </div></section>
+  </article>
+</main>
+<footer><div class="wrap"><div class="foot-bottom">
+  <span>© 2026 AREL GROUP S.R.L.S. · {T.vat_label} 04043580549 · Via di Ponente 37, 06132 Perugia (PG) · <a href="mailto:info@arelgroup.it">info@arelgroup.it</a> · <a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a></span>
+  <span>{!LIVE && <><span>{T.foot_proto}</span> · </>}<a href={langPath(lang, 'privacy/')}>{T.privacy_link}</a> · <button type="button" class="linkbtn" data-ck-open>{T.ck_prefs}</button></span>
+</div></div></footer>
+</Base>

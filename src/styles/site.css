@@ -503,3 +503,7 @@ footer{border-top:1px solid var(--line);padding-block:56px calc(40px + env(safe-
 .city-links{margin-top:12px;font-size:15px!important}
 .city-links a,.city-more a{color:var(--accent2);text-decoration:underline;text-underline-offset:3px}
 .city-more{margin-top:28px}
+/* Guide (/guide/) */
+.guide-brief div,.guide-time div{grid-template-columns:7.5em 1fr}
+.guide-time{max-width:52em}
+.guide-src{color:var(--accent2);text-decoration:underline;text-underline-offset:3px}

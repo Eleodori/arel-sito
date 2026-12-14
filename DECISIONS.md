@@ -1,5 +1,11 @@
 # DECISIONS
 
+## 2026-12-14 · Guide: prima guida sull'obbligo di formazione AI Act
+- Nuova sezione /guide/ (solo italiano): elenco in /guide/, guide in /guide/<slug>/. Contenuti in `src/data/guide.js`, componenti `Guide.astro` e `GuideHub.astro`. JSON-LD Article + BreadcrumbList + FAQPage; niente hreflang né alternative nella sitemap.
+- Prima guida: /guide/obbligo-formazione-ai-act/, per le ricerche informative su obbligo, Digital Omnibus e D.Lgs. 179/2026 che oggi prendono gli articoli di stampa. Porta al corso (link nella pagina del corso, campo `guide` in servizi.js, e CTA della guida); prezzo letto dalla pagina servizio.
+- Fatti verificati su fonti il 14/12/2026: Reg. UE 2026/1744 in vigore dal 27/7/2026 (art. 4 riscritto, obbligo di mezzi); registro interno sufficiente secondo la Commissione; art. 4 non sanzionato direttamente dall'art. 99 (art. 26 sì); D.Lgs. 179/2026 in vigore dal 23/10/2026, art. 42 (DVR, formazione sui rischi); AgID notifica, ACN vigilanza; alto rischio allegato III dal 2/12/2027, allegato I dal 2/8/2028. Riga finale "Guida informativa: non sostituisce una consulenza legale" (testo semplice, non un riquadro).
+- Link: footer della home ("Guide"), pagina del corso, llms.txt.
+
 ## 2026-12-14 · Pagina Formazione AI Act per la ricerca "corso AI Act"
 - I primi risultati per "corso AI Act" sono annunci (Reesonance, UniD: link con gclid) e grandi enti (PwC, TÜV, DataCamp). Spunti presi: title con "Corso AI Act per aziende" e "formazione obbligatoria", descrizione con attestati e registro, H1 che inizia con "Corso AI Act per aziende", programma per modulo (nuova sezione `program` in servizi.js, resa da Service.astro e in `syllabusSections` del nodo Course), FAQ "Quanto dura il corso?" e "Il corso tiene conto del Digital Omnibus?".
 - Non presi: conto alla rovescia sugli sconti, numero di ore gonfiato, certificazioni: l'art. 4 non chiede un formato né un attestato standard.
