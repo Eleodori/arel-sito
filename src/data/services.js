@@ -118,7 +118,7 @@ export const UPDATED = {
   'agenti-ai-automazioni': '2026-12-09',
   'migrazione-ecommerce': '2026-12-09',
   'sviluppo-app': '2026-12-09',
-  'formazione-ai-act': '2026-12-09',
+  'formazione-ai-act': '2026-12-14',
 };
 const LOCALE = { it: 'it-IT', en: 'en-GB', fr: 'fr-FR', de: 'de-DE' };
 export const dateLabel = (lang, iso) => new Intl.DateTimeFormat(LOCALE[lang], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso + 'T00:00:00Z'));
